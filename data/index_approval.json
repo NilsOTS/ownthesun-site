@@ -1,1 +1,30 @@
-{"approved_urls":[]}
+{
+  "approved_urls": [
+    "/",
+    "/loesungen/",
+    "/loesungen/photovoltaik/",
+    "/loesungen/waermepumpen/",
+    "/loesungen/stromspeicher/",
+    "/loesungen/wallbox/",
+    "/loesungen/energiemanagement/",
+    "/loesungen/gebaeudeeffizienz/",
+    "/loesungen/waermenetz/",
+    "/probleme/",
+    "/probleme/hohe-stromkosten/",
+    "/probleme/hohe-heizkosten/",
+    "/probleme/heizung-modernisieren/",
+    "/probleme/energieunabhaengigkeit/",
+    "/probleme/angebote-vergleichen/",
+    "/rechner/",
+    "/rechner/stromkosten/",
+    "/projekt-check/",
+    "/faq/",
+    "/region/",
+    "/region/de/",
+    "/region/de/schleswig-holstein/",
+    "/region/de/schleswig-holstein/kreis-pinneberg/",
+    "/region/de/schleswig-holstein/kreis-pinneberg/wedel/",
+    "/region/de/schleswig-holstein/kreis-pinneberg/schenefeld/",
+    "/region/de/schleswig-holstein/kreis-pinneberg/quickborn/"
+  ]
+}

@@ -6,7 +6,7 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "RSS"]
 [params]
   description = "Energie verständlich entscheiden: Wissen, Lösungen, Rechner und regionale Orientierung für Ihr Zuhause."
-  releaseReady = false
+  releaseReady = true
   email = "info@ownthesun.de"
 [markup.goldmark.renderer]
   unsafe = false
