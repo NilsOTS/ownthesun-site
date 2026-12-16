@@ -6,11 +6,11 @@
   "production_authorized": false,
   "preview_only": true,
   "contact_mode": "disabled",
-  "free_plan_verified": false,
-  "form_test_authorized": false,
+  "free_plan_verified": true,
+  "form_test_authorized": true,
   "mailbox_e2e_passed": false,
   "netlify_form_e2e_passed": false,
-  "processor_and_retention_reviewed": false,
+  "processor_and_retention_reviewed": true,
   "operator_details_confirmed": false,
   "index_review_confirmed": false
 }
