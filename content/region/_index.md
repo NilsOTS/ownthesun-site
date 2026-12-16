@@ -1,12 +1,14 @@
 {
   "title": "Energie in Ihrer Region",
-  "description": "Energie-Wissen für Deutschland, Österreich und die Schweiz – regionale Inhalte werden schrittweise aufgebaut.",
+  "description": "Regionale Energieinformationen für konkrete Standortfragen.",
   "weight": 10,
   "reviewed": "16.12.2026",
   "noindex": false,
   "utility": false,
   "keywords": [],
-  "eyebrow": "Deutschland · Österreich · Schweiz"
+  "eyebrow": "REGIONALE ENERGIEINFORMATIONEN"
 }
 
-Die erste aktive Inhaltsregion liegt in und um Hamburg. Allgemeine Entscheidungshilfen stehen unabhängig vom Wohnort bereit. Regionale Informationen und Angebote bleiben stets an Land und lokalen Prüfstand gebunden.
+Der regionale Schwerpunkt liegt derzeit in Hamburg und im angrenzenden Schleswig-Holstein. Allgemeine Entscheidungshilfen stehen unabhängig vom Wohnort bereit. Weitere Länderbereiche werden erst nach fachlicher Prüfung ausgebaut.
+
+[Ort oder Thema suchen](/suche/).

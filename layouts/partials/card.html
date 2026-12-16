@@ -1,4 +1,4 @@
 <article class="card">
-{{ with partial "resolve-visual.html" . }}<a class="card-image" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "visual-image.html" (dict "asset" . "role" "card") }}</a>{{ end }}
+{{ with partial "resolve-visual.html" . }}<a class="card-image" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "visual-image.html" (dict "asset" . "role" "card") }}</a><p class="visual-note"><a href="/redaktion/#bildhinweise">Digital erzeugtes Motiv · Bildhinweise</a></p>{{ end }}
 <div class="card-body"><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p><a class="text-link" href="{{ .RelPermalink }}" aria-label="{{ .Title }} ansehen">Mehr erfahren <span aria-hidden="true">→</span></a></div>
 </article>

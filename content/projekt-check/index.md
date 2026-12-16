@@ -9,4 +9,4 @@
   "tool": "project"
 }
 
-Beantworten Sie fünf Fragen. Sie erhalten eine Checkliste als Orientierung für eigene Recherchen oder das Gespräch mit einem Fachbetrieb. Ihr Ergebnis ist keine Fachplanung und keine Weiterleitung an einen Anbieter.
+Beantworten Sie die kurzen Fragen. Sie erhalten eine Checkliste als Orientierung für eigene Recherchen oder das Gespräch mit einem Fachbetrieb. Ihr Ergebnis ist keine Fachplanung und keine Weiterleitung an einen Anbieter.

@@ -1,4 +1,5 @@
 <form id="search-form" class="finder-form" action="/suche/" method="get">
-<div><label for="q">Ort, Thema oder Lösung</label><input id="q" name="q" type="search" placeholder="z. B. Wärmepumpe, Wedel" required></div><button class="button button-gold" type="submit">Suchen →</button></form>
-<p class="fine">Die Suche umfasst die bereits veröffentlichten Inhalte. Nicht für jeden Ort liegen eigene Informationen vor. Sie können einen anderen Ort auch direkt auf der Anfrageseite nennen.</p>
+<div><label for="search-location">Ort oder PLZ (optional)</label><input id="search-location" name="ort" list="known-locations" maxlength="80" placeholder="Ort oder PLZ" autocomplete="off">{{ partial "location-options.html" . }}</div>
+<div><label for="q">Thema oder Lösung (optional)</label><input id="q" name="q" type="search" maxlength="100" placeholder="z. B. Wärmepumpe"></div><button class="button button-gold" type="submit">Suchen →</button></form>
+<p class="fine">Standortinformationen und allgemeines Energiewissen werden getrennt angezeigt. Die hinterlegten Orte und PLZ-Beispiele bilden keine vollständige Abdeckung. Geben Sie keine vollständige Anschrift ein.</p>
 <div id="search-results" class="results" aria-live="polite"></div><noscript><p>Ohne JavaScript nutzen Sie die <a href="/sitemap/">Seitenübersicht</a>.</p></noscript>

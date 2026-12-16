@@ -1,5 +1,5 @@
 {{- $mode := partial "contact-mode.html" . -}}
-{{- if in (slice "netlify" "mail") $mode -}}
+{{- if in (slice "netlify" "mail" "test") $mode -}}
 <a class="button button-gold" href="/anfrage/">Unverbindliche Anfrage →</a>
 {{- else -}}
 <a class="button button-gold" href="/projekt-check/">Projekt-Check starten →</a>

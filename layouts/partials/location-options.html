@@ -1,0 +1,1 @@
+<datalist id="known-locations">{{ range .Site.Data.locations }}<option value="{{ .name }}"></option>{{ with .geo.postcode_example }}<option value="{{ . }}"></option>{{ end }}{{ end }}</datalist>

@@ -10,4 +10,6 @@
 
 Wissensseiten nennen ihre wesentlichen Quellen, sofern sie auf externen Fach- oder Standortinformationen beruhen. Hinweise auf veraltete Angaben oder Fehler können über die [Kontaktseite](/kontakt/) gemeldet werden.
 
-Die Fotos auf dieser Website wurden als illustrative KI-generierte Motive erstellt und stellen keine tatsächlichen Installationen, Kundenreferenzen oder bestimmten Herstellerprodukte dar.
+## Bildhinweise
+
+Als digital erzeugt gekennzeichnete Visualisierungen wurden mithilfe generativer KI erstellt. Sie zeigen beispielhafte Situationen, keine tatsächlichen Installationen, Kundenreferenzen oder konkret angebotenen Herstellerprodukte. Sie sind keine Referenzprojekte. Echte Referenzprojekte werden als solche kenntlich gemacht, sofern sie dokumentiert sind.

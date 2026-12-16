@@ -9,4 +9,4 @@
   "eyebrow": "Produktauswahl"
 }
 
-Konkrete Angebote und Preise werden erst nach Prüfung ergänzt. Bilder: KI-Illustrationen, keine angebotenen Herstellerprodukte.
+Konkrete Angebote und Preise werden erst nach Prüfung ergänzt. Digitale Beispielvisualisierungen zeigen keine konkret angebotenen Herstellerprodukte. [Bildhinweise](/redaktion/#bildhinweise).

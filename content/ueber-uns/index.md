@@ -8,6 +8,6 @@
   "keywords": []
 }
 
-OWN THE SUN hilft dabei, Energiefragen strukturiert zu verstehen, Technologien zu vergleichen und die richtigen nächsten Fragen zu stellen. Die Plattform ist für Deutschland, Österreich und die Schweiz ausgelegt. Der lokale Ausbau beginnt im Hamburger Raum. Wir erweitern die Standortabdeckung und landesspezifische Inhalte schrittweise.
+OWN THE SUN hilft dabei, Energiefragen strukturiert zu verstehen, Technologien zu vergleichen und die richtigen nächsten Fragen zu stellen. Allgemeine Entscheidungshilfen stehen unabhängig vom Wohnort bereit. Unser erster regionaler Schwerpunkt liegt in Hamburg und im angrenzenden Schleswig-Holstein. Landesspezifische Inhalte für weitere Märkte werden nach Prüfung ergänzt.
 
 Unser Anspruch ist nachvollziehbares Wissen statt pauschaler Versprechen. Die Plattform ist kein Nachweis eines eigenen Installationsbetriebs und ersetzt keine Fachplanung. Konkrete kommerzielle Beziehungen werden transparent ausgewiesen.

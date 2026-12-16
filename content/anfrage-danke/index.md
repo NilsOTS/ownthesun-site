@@ -1,7 +1,7 @@
 {
   "url": "/anfrage/danke/",
-  "title": "Anfrage – nächster Schritt",
-  "description": "Wie es nach einer erfolgreichen Anfrageübermittlung weitergeht.",
+  "title": "Vielen Dank für Ihr Interesse",
+  "description": "So geht es nach dem Absenden weiter.",
   "weight": 10,
   "reviewed": "16.12.2026",
   "noindex": true,
@@ -9,6 +9,8 @@
   "keywords": []
 }
 
-Nach erfolgreicher Übermittlung über das aktive Formular wird Ihre Anfrage geprüft. Diese Seite allein ist kein Nachweis einer Zustellung und kein Vertragsschluss. Wenn eine Fehlermeldung angezeigt wurde, nutzen Sie die [Kontaktseite](/kontakt/).
+Wenn Sie das aktive Formular erfolgreich abgesendet haben, prüfen wir Ihr Anliegen persönlich und melden uns über die von Ihnen angegebene Kontaktmöglichkeit.
 
-[Zur Startseite](/).
+Eine automatische Bestätigungs-E-Mail wird derzeit nicht versandt. Diese Seite allein bestätigt keine Zustellung. Falls eine Fehlermeldung angezeigt wurde, nutzen Sie bitte die [Kontaktseite](/kontakt/).
+
+[Zur Startseite](/) · [Wissen entdecken](/wissen/).

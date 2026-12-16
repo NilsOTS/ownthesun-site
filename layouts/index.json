@@ -1,1 +1,4 @@
-{{- $pages := slice -}}{{- range .Site.Pages -}}{{- if and (not .IsHome) (not .Params.utility) -}}{{- $pages = $pages | append (dict "title" .Title "description" .Description "url" .RelPermalink "section" .Section "country_scope" (.Params.country_scope | default "DACH") "keywords" (.Params.keywords | default (slice))) -}}{{- end -}}{{- end -}}{{- $pages | jsonify -}}
+{{- $pages := slice -}}{{- range .Site.Pages -}}{{- if and (not .IsHome) (not .Params.utility) -}}
+{{- $name := "" -}}{{- $postcode := "" -}}{{- $rel := .RelPermalink -}}
+{{- range where site.Data.locations "url" $rel -}}{{- $name = .name -}}{{- $postcode = .geo.postcode_example | default "" -}}{{- end -}}
+{{- $pages = $pages | append (dict "title" .Title "description" .Description "url" .RelPermalink "section" .Section "country_scope" (.Params.country_scope | default "DACH") "keywords" (.Params.keywords | default (slice)) "location" $name "postcode" $postcode) -}}{{- end -}}{{- end -}}{{- $pages | jsonify -}}

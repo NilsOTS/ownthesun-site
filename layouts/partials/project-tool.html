@@ -1,4 +1,4 @@
-<form id="project-form" class="tool-form">
+<form id="project-form" class="tool-form"><fieldset id="project-fields" disabled>
 <label for="project-country">Land</label><select id="project-country" name="country" required>{{ range .Site.Data.markets }}<option value="{{ .name }}">{{ .name }}</option>{{ end }}</select>
 <label for="project-location">Ort / PLZ (optional)</label><input id="project-location" name="location" placeholder="Ort oder Postleitzahl" maxlength="80">
 <label for="project-property">Immobilie</label><select id="project-property" name="property" required><option value="">Bitte wählen</option><option>Einfamilienhaus</option><option>Mehrfamilienhaus</option><option>Reihenhaus</option><option>Wohnung / Mietobjekt</option><option>Gewerbe</option></select>
@@ -7,6 +7,6 @@
 <label for="project-timing">Zeithorizont</label><select id="project-timing" name="timing"><option>Orientierung</option><option>Innerhalb 3 Monaten</option><option>Innerhalb 12 Monaten</option><option>Später</option></select>
 <button type="submit" class="button button-gold">Meine Checkliste erstellen →</button>
 <p class="fine">Keine Kontaktdaten erforderlich. Ihre Eingaben bleiben im Browser und werden nicht an OWN THE SUN gesendet.</p>
-</form>
-<div id="project-result" class="tool-result" hidden aria-live="polite"><h2>Ihre Projekt-Checkliste</h2><pre id="project-summary"></pre><button id="download-project" class="button button-outline" type="button">Checkliste herunterladen</button><a class="button button-gold" href="/anfrage/">{{ if in (slice "netlify" "mail") (partial "contact-mode.html" .) }}Unverbindliche Anfrage{{ else }}Anfrage vorbereiten{{ end }} →</a></div>
-{{ partial "lead-preview.html" . }}
+</fieldset></form>
+<noscript><p>Für die lokale Checkliste muss JavaScript aktiviert sein. Sie können alternativ die <a href="/loesungen/">Energielösungen</a> aufrufen.</p></noscript>
+<div id="project-result" class="tool-result" hidden aria-live="polite"><h2>Ihre Projekt-Checkliste</h2><pre id="project-summary"></pre><button id="download-project" class="button button-outline" type="button">Checkliste herunterladen</button><a id="project-contact" data-copy="{{ if in (slice "netlify" "test") (partial "contact-mode.html" .) }}true{{ else }}false{{ end }}" class="button button-gold" href="/anfrage/">{{ if in (slice "netlify" "mail" "test") (partial "contact-mode.html" .) }}Unverbindliche Anfrage{{ else }}Anfrage ansehen{{ end }} →</a>{{ if in (slice "netlify" "test") (partial "contact-mode.html" .) }}<p class="fine">Ausgewählte Angaben werden erst beim Klick lokal in das Anfrageformular übernommen. Sie entscheiden anschließend, ob Sie diese absenden.</p>{{ end }}</div>

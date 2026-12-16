@@ -7,6 +7,5 @@
 <main id="main">{{ block "main" . }}{{ end }}</main>
 {{ partial "footer.html" . }}
 <script src="/js/site.js" defer></script>
-{{ if and (ne hugo.Environment "production") (eq .Params.tool "project") }}<script src="/js/lead-preview.js" defer></script>{{ end }}
 </body>
 </html>

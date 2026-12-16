@@ -20,7 +20,8 @@
 <p class="fine">Der Link öffnet Ihr Mailprogramm. Senden Sie die E-Mail dort selbst ab. Kein automatischer Versand und keine automatische Weitergabe an Dritte. <a href="/datenschutz/">Datenschutzhinweise</a>.</p>
 {{ else }}
 {{ $name := "ots-energy-request-v1" }}{{ if eq $mode "test" }}{{ $name = "ots-energy-test-v1" }}{{ end }}
-{{ if eq $mode "test" }}<p class="test-notice"><strong>TESTBETRIEB – keine Kundenanfragen.</strong> Ausschließlich mit eigenen Testdaten nutzen. Keine Daten Dritter eingeben.</p>{{ else }}<p>Schildern Sie Ihr Vorhaben. Wir prüfen Ihre Anfrage persönlich und melden uns über den angegebenen Kontakt. Keine automatische Weitergabe und keine Zusage eines Fachbetriebs.</p>{{ end }}
+{{ if eq $mode "test" }}<p class="test-notice"><strong>TESTBETRIEB – keine Kundenanfragen.</strong> Ausschließlich mit eigenen Testdaten nutzen. Keine Daten Dritter eingeben.</p>{{ else }}<p>Schildern Sie Ihr Vorhaben. Wir prüfen Ihre Anfrage persönlich und melden uns über den angegebenen Kontakt. Unser regionaler Schwerpunkt liegt in Hamburg und Umland; außerhalb dieser Region prüfen wir zunächst die Möglichkeiten. Keine automatische Weitergabe und keine Zusage eines Fachbetriebs.</p>{{ end }}
+<p class="prefill-notice" id="prefill-notice" hidden>Angaben aus Ihrem Projekt-Check wurden lokal übernommen. Bitte prüfen und ergänzen Sie diese vor dem Absenden.</p>
 <form name="{{ $name }}" method="POST" action="/anfrage/danke/" data-netlify="true" netlify-honeypot="bot-field" class="tool-form contact-fields" id="energy-contact-form">
 <input type="hidden" name="form-name" value="{{ $name }}">
 <p hidden><label>Nicht ausfüllen <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>

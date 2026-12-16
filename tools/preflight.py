@@ -22,6 +22,15 @@ elif "--production" in sys.argv:
     if not params.get("email") or "@" not in params["email"]: failures.append("confirmed contact email missing")
     known={p["url"] for p in json.loads((root/"docs/seed_pages.json").read_text(encoding="utf-8")) if p["status"]=="content_seed"}
     if "/" not in approval or len(approval)!=len(set(approval)) or not set(approval)<=known: failures.append("approved home, known eligible URLs, no duplicates required")
+    for path in (root/"content").rglob("*.md"):
+        try:
+            front,_=json.JSONDecoder().raw_decode(path.read_text(encoding="utf-8"))
+            relative=path.parent.relative_to(root/"content").as_posix()
+            route=front.get("url") or ("/" if relative=="." else "/"+relative+"/")
+            if route in approval and front.get("noindex") is True:
+                failures.append(f"{route}: explicitly noindex; review before approval")
+        except Exception:
+            failures.append(f"{path}: invalid content front matter")
     for route in ["impressum","datenschutz","nutzungsbedingungen"]:
         raw=(root/"content"/route/"index.md").read_text(encoding="utf-8")
         try:
