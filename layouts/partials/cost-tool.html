@@ -1,0 +1,9 @@
+<form id="cost-form" class="tool-form">
+<label for="currency">Währung</label><select id="currency"><option value="EUR">EUR – Euro</option><option value="CHF">CHF – Schweizer Franken</option></select>
+<label for="kwh">Jährlicher Stromverbrauch (kWh)</label><input id="kwh" type="number" min="0" max="1000000" step="1" value="3500" required>
+<label for="rate">Arbeitspreis (ct bzw. Rp./kWh)</label><input id="rate" type="number" min="0" max="300" step="0.1" value="32" required>
+<label for="fixed">Jährlicher Grundpreis (gewählte Währung)</label><input id="fixed" type="number" min="0" max="10000" step="0.01" value="150" required>
+<label for="reduction">Angenommene Verbrauchssenkung (%)</label><input id="reduction" type="number" min="0" max="100" step="1" value="10" required>
+<button class="button button-gold" type="submit">Kosten berechnen →</button><p class="fine">Voreingestellte Werte sind Rechenbeispiele, keine aktuellen Tarife. Geben Sie alle Preise in derselben Währung ein; keine Währungsumrechnung.</p>
+</form>
+<div id="cost-result" class="tool-result" aria-live="polite" hidden></div>

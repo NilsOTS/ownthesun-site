@@ -1,0 +1,16 @@
+{
+  "governance_version": "1.0",
+  "design_accepted": false,
+  "operator_and_legal_approved": false,
+  "lead_capture_e2e_passed": false,
+  "production_authorized": false,
+  "preview_only": true,
+  "contact_mode": "disabled",
+  "free_plan_verified": false,
+  "form_test_authorized": false,
+  "mailbox_e2e_passed": false,
+  "netlify_form_e2e_passed": false,
+  "processor_and_retention_reviewed": false,
+  "operator_details_confirmed": false,
+  "index_review_confirmed": false
+}

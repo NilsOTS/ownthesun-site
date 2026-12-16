@@ -1,0 +1,6 @@
+{{- $links := slice -}}
+{{- range (.Params.related | default slice) -}}{{- with site.GetPage . -}}{{- if not (in $links .RelPermalink) -}}{{- $links = $links | append .RelPermalink -}}{{- end -}}{{- end -}}{{- end -}}
+{{- range (index .Site.Data.reach_links .RelPermalink | default slice) -}}{{- with site.GetPage . -}}{{- if not (in $links .RelPermalink) -}}{{- $links = $links | append .RelPermalink -}}{{- end -}}{{- end -}}{{- end -}}
+{{- if $links -}}
+<aside class="article-related"><h2>Weiterführend</h2><ul>{{ range first 5 $links }}{{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul></aside>
+{{- end -}}

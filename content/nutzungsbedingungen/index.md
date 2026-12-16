@@ -1,24 +1,13 @@
----
-title: "Nutzungsbedingungen"
-description: "Nutzungsbedingungen für ownthesun.de"
-date: 2025-08-10
----
+{
+  "title": "Nutzungsbedingungen – Freigabe erforderlich",
+  "description": "Allgemeine Orientierung zur vorgesehenen Plattformnutzung.",
+  "weight": 10,
+  "reviewed": "16.12.2026",
+  "noindex": true,
+  "utility": true,
+  "keywords": []
+}
 
-## 1. Geltungsbereich
-Diese Bedingungen regeln die Nutzung von **ownthesun.de** und aller Unterseiten.
+**Interner Freigabeentwurf.** Die Texte und Rechenwerkzeuge dienen der allgemeinen Orientierung. Sie sind keine Planung, Zusage, verbindliche Wirtschaftlichkeitsberechnung oder konkrete Installationsleistung. Eine kommerzielle Zusammenarbeit oder Beauftragung benötigt gesonderte bestätigte Bedingungen.
 
-## 2. Inhalte & Haftung
-Inhalte sind sorgfältig erstellt, ersetzen jedoch keine individuelle Fachberatung. Verbindlich sind nur individuell erstellte Angebote/Verträge.
-
-## 3. Lead-Anfragen & Vermittlung
-Mit Absenden einer Anfrage dürfen wir Sie zur Beratung kontaktieren.  
-**Eine Weitergabe Ihrer Daten an ausgewählte Fachpartner erfolgt ausschließlich, wenn Sie dem auf der Kontaktseite ausdrücklich zustimmen.** Kein Verkauf personenbezogener Daten.
-
-## 4. Urheberrecht
-Texte, Bilder, Logos und Layouts sind geschützt. Jede Nutzung außerhalb gesetzlicher Ausnahmen bedarf unserer Zustimmung.
-
-## 5. Verfügbarkeit
-Wir können Inhalte anpassen, erweitern oder vorübergehend deaktivieren.
-
-## 6. Recht
-Es gilt deutsches Recht. Sofern zulässig, Gerichtsstand Pinneberg.
+Vor Produktivfreigabe werden die endgültigen Nutzungsbedingungen passend zum tatsächlichen Geschäfts- und Vermittlungsmodell geprüft.

@@ -1,0 +1,688 @@
+[
+  {
+    "url": "/",
+    "title": "Energie-Wissen für Ihr Zuhause",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 30
+  },
+  {
+    "url": "/loesungen/",
+    "title": "Energielösungen",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 15
+  },
+  {
+    "url": "/loesungen/photovoltaik/",
+    "title": "Photovoltaik",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 12
+  },
+  {
+    "url": "/loesungen/waermepumpen/",
+    "title": "Wärmepumpen",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 11
+  },
+  {
+    "url": "/loesungen/stromspeicher/",
+    "title": "Stromspeicher",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 13
+  },
+  {
+    "url": "/loesungen/wallbox/",
+    "title": "Wallbox & Elektromobilität",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 26
+  },
+  {
+    "url": "/loesungen/energiemanagement/",
+    "title": "Energiemanagement",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 17
+  },
+  {
+    "url": "/loesungen/gebaeudeeffizienz/",
+    "title": "Gebäudeeffizienz",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 16
+  },
+  {
+    "url": "/loesungen/waermenetz/",
+    "title": "Wärmenetze",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 10
+  },
+  {
+    "url": "/probleme/",
+    "title": "Energieprobleme lösen",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 21
+  },
+  {
+    "url": "/probleme/hohe-stromkosten/",
+    "title": "Hohe Stromkosten",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 16
+  },
+  {
+    "url": "/probleme/hohe-heizkosten/",
+    "title": "Hohe Heizkosten",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 15
+  },
+  {
+    "url": "/probleme/heizung-modernisieren/",
+    "title": "Heizung modernisieren",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 21
+  },
+  {
+    "url": "/probleme/energieunabhaengigkeit/",
+    "title": "Mehr Energieunabhängigkeit",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 26
+  },
+  {
+    "url": "/probleme/angebote-vergleichen/",
+    "title": "Angebote schwer vergleichbar",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 28
+  },
+  {
+    "url": "/wissen/",
+    "title": "Energie-Wissen",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 14
+  },
+  {
+    "url": "/wissen/photovoltaik-planung/",
+    "title": "Photovoltaik richtig planen",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 27
+  },
+  {
+    "url": "/wissen/waermepumpe-altbau/",
+    "title": "Wärmepumpe im Altbau",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 20
+  },
+  {
+    "url": "/wissen/speicher-wirtschaftlichkeit/",
+    "title": "Wann lohnt sich ein Stromspeicher?",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 34
+  },
+  {
+    "url": "/wissen/de/",
+    "title": "Deutschland: Länderwissen",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 25
+  },
+  {
+    "url": "/wissen/de/foerderung-heizung/",
+    "title": "Förderung für die Heizungsmodernisierung in Deutschland",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 55
+  },
+  {
+    "url": "/wissen/dynamische-stromtarife/",
+    "title": "Dynamische Stromtarife verstehen",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 32
+  },
+  {
+    "url": "/wissen/angebote-richtig-vergleichen/",
+    "title": "Energieangebote richtig vergleichen",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 35
+  },
+  {
+    "url": "/wissen/de/waermeplanung/",
+    "title": "Kommunale Wärmeplanung in Deutschland verstehen",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 47
+  },
+  {
+    "url": "/immobilien/",
+    "title": "Energie für Ihre Immobilie",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 26
+  },
+  {
+    "url": "/immobilien/einfamilienhaus/",
+    "title": "Einfamilienhaus",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 15
+  },
+  {
+    "url": "/immobilien/altbau/",
+    "title": "Altbau & Bestandsimmobilie",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 26
+  },
+  {
+    "url": "/immobilien/mehrfamilienhaus/",
+    "title": "Mehrfamilienhaus",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 16
+  },
+  {
+    "url": "/immobilien/wohnung/",
+    "title": "Wohnung & Mietobjekt",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 20
+  },
+  {
+    "url": "/immobilien/gewerbe/",
+    "title": "Gewerbeimmobilie",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 16
+  },
+  {
+    "url": "/vergleich/",
+    "title": "Energielösungen vergleichen",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 27
+  },
+  {
+    "url": "/vergleich/pv-mit-oder-ohne-speicher/",
+    "title": "PV mit oder ohne Speicher?",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 26
+  },
+  {
+    "url": "/vergleich/waermepumpe-oder-waermenetz/",
+    "title": "Wärmepumpe oder Wärmenetz?",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 26
+  },
+  {
+    "url": "/vergleich/festpreis-oder-dynamischer-stromtarif/",
+    "title": "Festpreis oder dynamischer Stromtarif?",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 38
+  },
+  {
+    "url": "/rechner/",
+    "title": "Energie-Rechner & Checks",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 24
+  },
+  {
+    "url": "/rechner/stromkosten/",
+    "title": "Stromkosten berechnen",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 21
+  },
+  {
+    "url": "/produkte/",
+    "title": "Produkte verstehen & vergleichen",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 32
+  },
+  {
+    "url": "/produkte/solarmodule/",
+    "title": "Solarmodule auswählen",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 21
+  },
+  {
+    "url": "/produkte/speicher/",
+    "title": "Batteriespeicher auswählen",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 26
+  },
+  {
+    "url": "/produkte/waermepumpen/",
+    "title": "Wärmepumpen auswählen",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 21
+  },
+  {
+    "url": "/produkte/wallbox/",
+    "title": "Wallbox auswählen",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 17
+  },
+  {
+    "url": "/produkte/energiemanagement/",
+    "title": "Energiemanagement auswählen",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 27
+  },
+  {
+    "url": "/fachpartner/",
+    "title": "Fachbetriebe & Partner",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 22
+  },
+  {
+    "url": "/fachpartner/fachbetrieb-auswaehlen/",
+    "title": "Den passenden Fachbetrieb auswählen",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 35
+  },
+  {
+    "url": "/fachpartner/partner-werden/",
+    "title": "Fachbetrieb werden – Zusammenarbeit prüfen",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 42
+  },
+  {
+    "url": "/region/",
+    "title": "Energie in Ihrer Region",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 23
+  },
+  {
+    "url": "/region/de/",
+    "title": "Deutschland",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 11
+  },
+  {
+    "url": "/region/at/",
+    "title": "Österreich",
+    "type": "hub",
+    "status": "review_before_index",
+    "title_length": 10
+  },
+  {
+    "url": "/region/ch/",
+    "title": "Schweiz",
+    "type": "hub",
+    "status": "review_before_index",
+    "title_length": 7
+  },
+  {
+    "url": "/region/de/hamburg/",
+    "title": "Hamburg",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 7
+  },
+  {
+    "url": "/region/de/schleswig-holstein/",
+    "title": "Schleswig-Holstein – Pilotgebiet",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 32
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/",
+    "title": "Kreis Pinneberg",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 15
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-segeberg/",
+    "title": "Kreis Segeberg",
+    "type": "hub",
+    "status": "content_seed",
+    "title_length": 14
+  },
+  {
+    "url": "/region/de/hamburg/hamburg-mitte/",
+    "title": "Energie in Hamburg-Mitte",
+    "type": "topic_hub",
+    "status": "review_before_index",
+    "title_length": 24
+  },
+  {
+    "url": "/region/de/hamburg/altona/",
+    "title": "Energie in Hamburg-Altona",
+    "type": "topic_hub",
+    "status": "review_before_index",
+    "title_length": 25
+  },
+  {
+    "url": "/region/de/hamburg/eimsbuettel/",
+    "title": "Energie in Hamburg-Eimsbüttel",
+    "type": "topic_hub",
+    "status": "review_before_index",
+    "title_length": 29
+  },
+  {
+    "url": "/region/de/hamburg/niendorf/",
+    "title": "Energie in Hamburg-Niendorf",
+    "type": "topic_hub",
+    "status": "review_before_index",
+    "title_length": 27
+  },
+  {
+    "url": "/region/de/hamburg/schnelsen/",
+    "title": "Energie in Hamburg-Schnelsen",
+    "type": "topic_hub",
+    "status": "review_before_index",
+    "title_length": 28
+  },
+  {
+    "url": "/region/de/hamburg/eidelstedt/",
+    "title": "Energie in Hamburg-Eidelstedt",
+    "type": "topic_hub",
+    "status": "review_before_index",
+    "title_length": 29
+  },
+  {
+    "url": "/region/de/hamburg/blankenese/",
+    "title": "Energie in Hamburg-Blankenese",
+    "type": "topic_hub",
+    "status": "review_before_index",
+    "title_length": 29
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/wedel/",
+    "title": "Energie in Wedel",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 16
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/halstenbek/",
+    "title": "Energie in Halstenbek",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 21
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/schenefeld/",
+    "title": "Energie in Schenefeld bei Hamburg",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 33
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/quickborn/",
+    "title": "Energie in Quickborn",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 20
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/elmshorn/",
+    "title": "Energie in Elmshorn",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 19
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-segeberg/norderstedt/",
+    "title": "Energie in Norderstedt",
+    "type": "topic_hub",
+    "status": "content_seed",
+    "title_length": 22
+  },
+  {
+    "url": "/projekt-check/",
+    "title": "Ihr Energie-Projekt-Check",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 25
+  },
+  {
+    "url": "/suche/",
+    "title": "Energie-Finder",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 14
+  },
+  {
+    "url": "/anfrage/",
+    "title": "Ihr Energievorhaben",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 19
+  },
+  {
+    "url": "/kontakt/",
+    "title": "Kontakt",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 7
+  },
+  {
+    "url": "/ueber-uns/",
+    "title": "Über OWN THE SUN",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 16
+  },
+  {
+    "url": "/methodik/",
+    "title": "So arbeiten wir",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 15
+  },
+  {
+    "url": "/redaktion/",
+    "title": "Redaktion & Aktualität",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 22
+  },
+  {
+    "url": "/transparenz/",
+    "title": "Transparenz & Vermittlung",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 25
+  },
+  {
+    "url": "/faq/",
+    "title": "Häufige Energiefragen",
+    "type": "page",
+    "status": "content_seed",
+    "title_length": 21
+  },
+  {
+    "url": "/sitemap/",
+    "title": "Seitenübersicht",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 15
+  },
+  {
+    "url": "/impressum/",
+    "title": "Impressum – Freigabe erforderlich",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 33
+  },
+  {
+    "url": "/datenschutz/",
+    "title": "Datenschutz – Freigabe erforderlich",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 35
+  },
+  {
+    "url": "/nutzungsbedingungen/",
+    "title": "Nutzungsbedingungen – Freigabe erforderlich",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 43
+  },
+  {
+    "url": "/probleme/grundpreis-arbeitspreis/",
+    "title": "Grundpreis und Arbeitspreis vergleichen",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 39
+  },
+  {
+    "url": "/probleme/waermebedarf-unbekannt/",
+    "title": "Wärmebedarf und Heizlast unterscheiden",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 38
+  },
+  {
+    "url": "/probleme/hohe-vorlauftemperatur/",
+    "title": "Hohe Vorlauftemperatur: vor dem Heizungstausch prüfen",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 53
+  },
+  {
+    "url": "/probleme/verschattung/",
+    "title": "Photovoltaik bei verschattetem Dach",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 35
+  },
+  {
+    "url": "/probleme/pv-und-dachsanierung/",
+    "title": "Photovoltaik und Dachsanierung gemeinsam planen",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 47
+  },
+  {
+    "url": "/probleme/speicher-kapazitaet/",
+    "title": "Wie groß sollte ein Stromspeicher sein?",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 39
+  },
+  {
+    "url": "/probleme/speicher-nachruesten/",
+    "title": "Stromspeicher bei vorhandener PV nachrüsten",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 43
+  },
+  {
+    "url": "/probleme/pv-ueberschussladen/",
+    "title": "Elektroauto mit PV-Überschuss laden",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 35
+  },
+  {
+    "url": "/probleme/kauf-oder-miete/",
+    "title": "PV-Anlage kaufen oder mieten?",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 29
+  },
+  {
+    "url": "/probleme/amortisation-unklar/",
+    "title": "Amortisation eines Energieprojekts berechnen",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 44
+  },
+  {
+    "url": "/probleme/projekt-reihenfolge/",
+    "title": "Energieprojekte in sinnvoller Reihenfolge planen",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 48
+  },
+  {
+    "url": "/probleme/lade-kosten-vergleichen/",
+    "title": "Ladekosten zu Hause und unterwegs vergleichen",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 45
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/rellingen/",
+    "title": "Energieplanung in Rellingen",
+    "type": "local",
+    "status": "review_before_index",
+    "title_length": 27
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/appen/",
+    "title": "Energieprojekte in Appen",
+    "type": "local",
+    "status": "review_before_index",
+    "title_length": 24
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/uetersen/",
+    "title": "Wärme- und Energieentscheidungen in Uetersen",
+    "type": "local",
+    "status": "review_before_index",
+    "title_length": 44
+  },
+  {
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/boenningstedt/",
+    "title": "Wärmeplanung und Energie in Bönningstedt",
+    "type": "local",
+    "status": "review_before_index",
+    "title_length": 40
+  },
+  {
+    "url": "/region/de/hamburg/rissen/",
+    "title": "Solarstrom und Wärme in Hamburg-Rissen",
+    "type": "local",
+    "status": "review_before_index",
+    "title_length": 38
+  },
+  {
+    "url": "/region/de/hamburg/osdorf/",
+    "title": "Energieprojekte in Hamburg-Osdorf",
+    "type": "local",
+    "status": "review_before_index",
+    "title_length": 33
+  },
+  {
+    "url": "/anfrage/danke/",
+    "title": "Anfrage – nächster Schritt",
+    "type": "page",
+    "status": "review_before_index",
+    "title_length": 26
+  }
+]

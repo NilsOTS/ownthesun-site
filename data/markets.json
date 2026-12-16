@@ -1,0 +1,32 @@
+[
+  {
+    "code": "DE",
+    "name": "Deutschland",
+    "locale": "de-DE",
+    "currency": "EUR",
+    "geo_namespace": "IV_GEO_MASTER_V6_STRICT",
+    "status": "pilot",
+    "label": "Pilotregion Hamburg & Umland",
+    "url": "/region/de/"
+  },
+  {
+    "code": "AT",
+    "name": "Österreich",
+    "locale": "de-AT",
+    "currency": "EUR",
+    "geo_namespace": "AT_native_pending",
+    "status": "planned",
+    "label": "Regionalbereich in Vorbereitung",
+    "url": "/region/at/"
+  },
+  {
+    "code": "CH",
+    "name": "Schweiz",
+    "locale": "de-CH",
+    "currency": "CHF",
+    "geo_namespace": "CH_native_pending",
+    "status": "planned",
+    "label": "Regionalbereich in Vorbereitung",
+    "url": "/region/ch/"
+  }
+]

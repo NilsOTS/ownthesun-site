@@ -1,16 +1,10 @@
-<header class="ots-header" style="text-align:center; margin-bottom: 28px;">
-  <a href="/" aria-label="Zur Startseite">
-    <img src="{{ "/images/OwnTheSun LOGO FINAL 2000.png" | relURL }}"
-         alt="Own The Sun Logo"
-         class="logo"
-         style="max-width: 260px; height: auto; margin-bottom: 12px;" />
-  </a>
-  <h1 class="headline" style="font-family:'Playfair Display', serif; font-size:2rem; font-weight:700; margin: 0 0 8px 0; color:#02476D;">
-    30 Jahre freie Energie aus der<br> Sonne für Ihre Unabhängigkeit
-  </h1>
-  <p class="subheadline"
-    style="font-family:'Inter', sans-serif; font-size:1.125rem; line-height:1.5;
-           margin:0 auto; max-width:42rem; color:#02476D; text-align:center;">
-    Premium-Produkte mit extra langer Garantie &amp; persönlicher Beratung.
-  </p>
+<header class="site-header">
+<div class="header-inner wrap">
+<a href="/" class="brand" aria-label="Own The Sun Startseite"><img src="/images/OwnTheSun%20LOGO%20FINAL%202000.png" width="86" height="86" alt="OWN THE SUN Original-Logo"></a>
+<nav class="desktop-nav" aria-label="Hauptnavigation">
+{{ range .Site.Data.navigation.main }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}
+</nav>
+<a class="button button-gold header-cta" href="{{ if in (slice "netlify" "mail") (partial "contact-mode.html" .) }}/anfrage/{{ else }}/projekt-check/{{ end }}">{{ if in (slice "netlify" "mail") (partial "contact-mode.html" .) }}Anfrage{{ else }}Projekt prüfen{{ end }} <span aria-hidden="true">→</span></a>
+<details class="mobile-nav"><summary>Menü</summary><nav aria-label="Mobile Navigation">{{ range .Site.Data.navigation.main }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}<a href="/projekt-check/">Projekt prüfen →</a><a href="/anfrage/">Anfrage →</a></nav></details>
+</div>
 </header>

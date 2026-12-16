@@ -1,13 +1,68 @@
 [build]
-  # Hugo generiert alles in /public
+  command = "hugo --environment preview --gc --minify"
   publish = "public"
-  command = "hugo --gc --minify"
-
-[context.production.environment]
+[build.environment]
   HUGO_VERSION = "0.124.1"
+  HUGO_ENABLEGITINFO = "false"
+[context.production]
+  command = "python3 tools/preflight.py --production && hugo --environment production --gc --minify && python3 tools/verify.py public"
 
-# Alle „Friendly URLs“ (z. B. /kontakt, /produkte/solar-1) auf die statische index.html
+# Protect ephemeral previews from indexing. No SPA catch-all redirect.
+[context.deploy-preview]
+  command = "hugo --environment preview --gc --minify"
+[context.branch-deploy]
+  command = "hugo --environment preview --gc --minify"
+
 [[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+  from = "/disclaimerkontakt/"
+  to = "/transparenz/"
+  status = 301
+[[redirects]]
+  from = "/disclaimer/"
+  to = "/transparenz/"
+  status = 301
+[[redirects]]
+  from = "/thank-you/"
+  to = "/kontakt/"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# Preserve old preview paths; explicit country namespace is canonical.
+[[redirects]]
+  from = "/region/hamburg/*"
+  to = "/region/de/hamburg/:splat"
+  status = 301
+[[redirects]]
+  from = "/region/schleswig-holstein/*"
+  to = "/region/de/schleswig-holstein/:splat"
+  status = 301
+[[redirects]]
+  from = "/wissen/foerderung-heizung/"
+  to = "/wissen/de/foerderung-heizung/"
+  status = 301
+[[redirects]]
+  from = "/wissen/waermeplanung/"
+  to = "/wissen/de/waermeplanung/"
+  status = 301
+
+# Explicit test branch only; activation requires the verified Free plan and owner authorization.
+[context."ots-formtest"]
+  command = "python3 tools/preflight.py --formtest && hugo --environment formtest --gc --minify && python3 tools/verify.py public"
+
+[[redirects]]
+  from = "/kontakt/thank-you/"
+  to = "/kontakt/"
+  status = 301
+
+# Historische Ratgeber-Verlinkung aus dem Altbestand: fachlich passender Wissens-Hub.
+[[redirects]]
+  from = "/ratgeber/"
+  to = "/wissen/"
+  status = 301

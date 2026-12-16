@@ -1,38 +1,15 @@
----
-title: "Datenschutzerklärung"
-description: "Informationen zur Verarbeitung personenbezogener Daten auf ownthesun.de"
-date: 2025-08-10
----
+{
+  "title": "Datenschutz – Freigabe erforderlich",
+  "description": "Hinweise zur technischen Vorschau und Vorbereitung der endgültigen Datenschutzerklärung.",
+  "weight": 10,
+  "reviewed": "16.12.2026",
+  "noindex": true,
+  "utility": true,
+  "keywords": []
+}
 
-## 1. Verantwortlicher
-OWN THE SUN – Inh. Nils Haack  
-Stinnhorn 10c, 25469 Halstenbek, Deutschland  
-E-Mail: info@ownthesun.de
+**Interner Freigabeentwurf, nicht die endgültige Datenschutzerklärung.**
 
-## 2. Hosting & Sicherheit
-Statische Auslieferung via CDN, Übertragung per TLS/HTTPS. Server-/Sicherheitslogs nur zur Gewährleistung der Stabilität (Art. 6 Abs. 1 lit. f DSGVO).
+In dieser Vorschau sind keine Drittanbieter-Tracking-Skripte, externen Schriftabrufe oder aktiven Online-Anfrageübermittlungen eingebaut. Rechner und Checkliste verarbeiten Eingaben im Browser. Der Hostinganbieter kann technisch bedingte Verbindungsdaten verarbeiten; seine Verwendung und die endgültigen Betreiber- und Prozessangaben müssen vor dem Produktivbetrieb geprüft werden.
 
-## 3. Einwilligungs-Management
-Statistik-/Marketing-Skripte (z. B. Google Tag Manager/Analytics, Meta Pixel) werden erst nach Ihrer Einwilligung geladen (Art. 6 Abs. 1 lit. a DSGVO). Widerruf jederzeit über das Banner.
-
-## 4. Kontakt & Lead-Anfragen
-**Zweck:** Beantwortung Ihrer Anfrage, Beratung, Angebotserstellung, Projektvorbereitung.  
-**Daten:** Name, E-Mail, Telefon (optional), PLZ (optional), Nachricht, Metadaten (Zeitstempel, Referrer).  
-**Rechtsgrundlagen:** Art. 6 Abs. 1 lit. b (vorvertraglich), Art. 6 Abs. 1 lit. f (Kommunikation), **Art. 6 Abs. 1 lit. a** für **optionale** Weitergabe an Fachpartner (Abschnitt 5).  
-**Speicherdauer:** Grundsatz 12 Monate nach letzter Aktivität bzw. bis Widerruf/Widerspruch; gesetzliche Pflichten unberührt.
-
-## 5. Weitergabe an ausgewählte Fachpartner (optional)
-Nur **mit Ihrer ausdrücklichen Einwilligung** geben wir Ihre Anfrage an sorgfältig ausgewählte Meisterbetriebe/Fachpartner in der Region weiter (z. B. Elektro-, Dach- oder Heizungsbetriebe) – ausschließlich zur Angebotserstellung.  
-**Rechtsgrundlage:** Art. 6 Abs. 1 lit. a DSGVO. **Widerruf** jederzeit an info@ownthesun.de.  
-**Hinweis:** Ohne Einwilligung findet **keine** Weitergabe statt. **Kein Verkauf personenbezogener Daten.**
-
-## 6. Auftragsverarbeitung
-Wir nutzen automatisierte Workflows (z. B. n8n) in der EU. Auftragsverarbeitungsverträge nach Art. 28 DSGVO bestehen.
-
-## 7. Analyse & Marketing (nur mit Einwilligung)
-Google Tag Manager/Analytics und Meta Pixel können zur Reichweitenmessung/Kampagnenoptimierung eingesetzt werden (Art. 6 Abs. 1 lit. a). Widerruf jederzeit über das Banner.
-
-## 8. Ihre Rechte
-Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch. Beschwerderecht bei einer Datenschutzaufsichtsbehörde.
-
-*Stand: 10.08.2025*
+Bei einem Klick auf einen externen Link oder eine Mailadresse verlassen Sie gegebenenfalls die Website beziehungsweise öffnen Ihr eigenes Mailprogramm. Die endgültige Erklärung ist vor Freigabe auf tatsächliches Hosting, Formulare, Empfänger, Speicherfristen und alle verwendeten Dienste abzustimmen.

@@ -1,0 +1,2 @@
+<ul class="site-map-list">{{ range .Site.Sections.ByTitle }}{{ partial "sitemap-node.html" . }}{{ end }}</ul>
+<h2>Weitere Seiten</h2><ul>{{ range .Site.RegularPages }}{{ if eq .Section "" }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul>

@@ -1,0 +1,3 @@
+{{- $groups := site.Data.problem_navigation -}}
+<nav class="problem-jump wrap" aria-label="Themenbereiche">{{ range $groups }}<a href="#gruppe-{{ .id }}">{{ .label }}</a>{{ end }}</nav>
+{{ range $groups }}<section id="gruppe-{{ .id }}" class="wrap section problem-group"><h2>{{ .label }}</h2><div class="card-grid">{{ range .routes }}{{ with site.GetPage . }}{{ partial "card.html" . }}{{ end }}{{ end }}</div></section>{{ end }}

@@ -1,9 +1,13 @@
----
-title: "Kontakt & kostenfreie Erstberatung"
-description: "Unabhängige Energie mit Own The Sun: PV, Speicher, Wärmepumpe & Wallbox. Kostenfreie Erstberatung – jetzt anfragen."
-h1: "Kostenfreie Erstberatung anfragen"
-layout: "single"
-url: "/kontakt/"
----
+{
+  "title": "Kontakt",
+  "description": "Sie haben eine Frage zu OWN THE SUN oder möchten eine Zusammenarbeit besprechen?",
+  "weight": 10,
+  "reviewed": "16.12.2026",
+  "noindex": true,
+  "utility": true,
+  "keywords": []
+}
 
-{{< ots-contact >}}
+Für ein konkretes Energievorhaben nutzen Sie die [Anfrageseite](/anfrage/). Für die Vorbereitung Ihrer Entscheidung steht der [Projekt-Check](/projekt-check/) zur Verfügung.
+
+Allgemeiner Kontakt: [info@ownthesun.de](mailto:info@ownthesun.de).

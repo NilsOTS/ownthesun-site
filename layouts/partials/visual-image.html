@@ -1,0 +1,7 @@
+{{- $a := .asset -}}
+{{- $role := .role -}}
+{{- $srcset := slice -}}
+{{- range $a.variants -}}{{- $srcset = $srcset | append (printf "%s %dw" .path (int .width)) -}}{{- end -}}
+{{- $sizes := "(min-width:1051px) 400px, (min-width:491px) 48vw, 100vw" -}}
+{{- if eq $role "hero" -}}{{- $sizes = "(min-width:801px) 600px, calc(100vw - 32px)" -}}{{- else if eq $role "article" -}}{{- $sizes = "(min-width:1051px) 820px, (min-width:801px) 65vw, calc(100vw - 32px)" -}}{{- else if eq $role "compact" -}}{{- $sizes = "96px" -}}{{- end -}}
+<img src="{{ (index $a.variants 1).path }}" srcset="{{ delimit $srcset ", " }}" sizes="{{ $sizes }}" alt="{{ if not (in (slice "card" "compact") $role) }}{{ $a.alt }}{{ end }}" width="{{ int $a.width }}" height="{{ int $a.height }}" {{ if eq $role "hero" }}fetchpriority="high" loading="eager"{{ else }}loading="lazy" decoding="async"{{ end }}>

@@ -1,0 +1,3 @@
+{{- with partial "resolve-visual.html" . -}}
+<figure class="article-image">{{ partial "visual-image.html" (dict "asset" . "role" "article") }}<figcaption>{{ .caption }}.</figcaption></figure>
+{{- end -}}

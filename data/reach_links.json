@@ -1,0 +1,129 @@
+{
+  "/probleme/hohe-stromkosten/": [
+    "/loesungen/photovoltaik/",
+    "/loesungen/stromspeicher/",
+    "/rechner/stromkosten/"
+  ],
+  "/probleme/hohe-heizkosten/": [
+    "/loesungen/waermepumpen/",
+    "/loesungen/gebaeudeeffizienz/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/probleme/heizung-modernisieren/": [
+    "/loesungen/waermepumpen/",
+    "/wissen/de/waermeplanung/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/probleme/energieunabhaengigkeit/": [
+    "/loesungen/photovoltaik/",
+    "/loesungen/stromspeicher/",
+    "/vergleich/pv-mit-oder-ohne-speicher/"
+  ],
+  "/probleme/angebote-vergleichen/": [
+    "/wissen/angebote-richtig-vergleichen/",
+    "/projekt-check/",
+    "/fachpartner/"
+  ],
+  "/loesungen/photovoltaik/": [
+    "/probleme/hohe-stromkosten/",
+    "/vergleich/pv-mit-oder-ohne-speicher/",
+    "/loesungen/stromspeicher/"
+  ],
+  "/loesungen/waermepumpen/": [
+    "/probleme/heizung-modernisieren/",
+    "/probleme/hohe-heizkosten/",
+    "/wissen/de/waermeplanung/"
+  ],
+  "/loesungen/stromspeicher/": [
+    "/probleme/energieunabhaengigkeit/",
+    "/vergleich/pv-mit-oder-ohne-speicher/",
+    "/loesungen/energiemanagement/"
+  ],
+  "/loesungen/wallbox/": [
+    "/loesungen/photovoltaik/",
+    "/loesungen/energiemanagement/",
+    "/rechner/stromkosten/"
+  ],
+  "/loesungen/energiemanagement/": [
+    "/wissen/dynamische-stromtarife/",
+    "/loesungen/stromspeicher/",
+    "/rechner/stromkosten/"
+  ],
+  "/loesungen/gebaeudeeffizienz/": [
+    "/probleme/hohe-heizkosten/",
+    "/immobilien/altbau/",
+    "/probleme/heizung-modernisieren/"
+  ],
+  "/loesungen/waermenetz/": [
+    "/wissen/de/waermeplanung/",
+    "/vergleich/waermepumpe-oder-waermenetz/",
+    "/region/de/"
+  ],
+  "/wissen/de/waermeplanung/": [
+    "/loesungen/waermenetz/",
+    "/vergleich/waermepumpe-oder-waermenetz/",
+    "/region/de/"
+  ],
+  "/vergleich/waermepumpe-oder-waermenetz/": [
+    "/wissen/de/waermeplanung/",
+    "/probleme/heizung-modernisieren/",
+    "/loesungen/waermenetz/"
+  ],
+  "/vergleich/pv-mit-oder-ohne-speicher/": [
+    "/loesungen/stromspeicher/",
+    "/wissen/speicher-wirtschaftlichkeit/",
+    "/probleme/energieunabhaengigkeit/"
+  ],
+  "/region/de/hamburg/hamburg-mitte/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/hamburg/altona/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/hamburg/eimsbuettel/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/hamburg/niendorf/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/hamburg/schnelsen/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/hamburg/eidelstedt/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/hamburg/blankenese/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/schleswig-holstein/kreis-pinneberg/wedel/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/schleswig-holstein/kreis-pinneberg/halstenbek/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/schleswig-holstein/kreis-pinneberg/schenefeld/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/schleswig-holstein/kreis-pinneberg/quickborn/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/schleswig-holstein/kreis-pinneberg/elmshorn/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ],
+  "/region/de/schleswig-holstein/kreis-segeberg/norderstedt/": [
+    "/probleme/heizung-modernisieren/",
+    "/vergleich/waermepumpe-oder-waermenetz/"
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "version": "1.0",
+  "asset_policy": "generic DACH illustrations only; never proof of location, product or partner; no automatic fallback for unrecognized topics",
+  "assets": {
+    "home": {
+      "path": "/images/hero.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Wohnhaus mit Solardach, Garten und Wärmepumpe (Illustration)",
+      "caption": "KI-Illustration · keine Referenzanlage",
+      "scope": "DACH",
+      "type": "illustration",
+      "variants": [
+        {
+          "path": "/images/hero-480.webp",
+          "width": 480,
+          "bytes": 35374
+        },
+        {
+          "path": "/images/hero-800.webp",
+          "width": 800,
+          "bytes": 90936
+        },
+        {
+          "path": "/images/hero.webp",
+          "width": 1536,
+          "bytes": 351492
+        }
+      ],
+      "sha256": "bd1157913a3ca3b36b490761f3cb84b99961f8ed21c45f6895dedd2bdbdd5351"
+    },
+    "pv": {
+      "path": "/images/solar.webp",
+      "width": 1000,
+      "height": 667,
+      "alt": "Dach mit schwarzen Photovoltaikmodulen (Illustration)",
+      "caption": "KI-Illustration · keine Referenzanlage",
+      "scope": "DACH",
+      "type": "illustration",
+      "variants": [
+        {
+          "path": "/images/solar-480.webp",
+          "width": 480,
+          "bytes": 31830
+        },
+        {
+          "path": "/images/solar-800.webp",
+          "width": 800,
+          "bytes": 70074
+        },
+        {
+          "path": "/images/solar.webp",
+          "width": 1000,
+          "bytes": 122826
+        }
+      ],
+      "sha256": "612f11ada766cd72e4e43a9330d03ea6436ab1393bbe3a2982b19843e3823e19"
+    },
+    "heat": {
+      "path": "/images/heat.webp",
+      "width": 1000,
+      "height": 667,
+      "alt": "Wärmepumpen-Außengerät an einem Wohngebäude (Illustration)",
+      "caption": "KI-Illustration · keine Referenzanlage",
+      "scope": "DACH",
+      "type": "illustration",
+      "variants": [
+        {
+          "path": "/images/heat-480.webp",
+          "width": 480,
+          "bytes": 33340
+        },
+        {
+          "path": "/images/heat-800.webp",
+          "width": 800,
+          "bytes": 86820
+        },
+        {
+          "path": "/images/heat.webp",
+          "width": 1000,
+          "bytes": 169706
+        }
+      ],
+      "sha256": "49efec1c1167f0769466182aa20cf150fe1e637b8679a0a7e3e3e444b53a5f96"
+    },
+    "storage": {
+      "path": "/images/storage.webp",
+      "width": 1000,
+      "height": 667,
+      "alt": "Stationärer Batteriespeicher in einem Technikraum (Illustration)",
+      "caption": "KI-Illustration · keine Referenzanlage",
+      "scope": "DACH",
+      "type": "illustration",
+      "variants": [
+        {
+          "path": "/images/storage-480.webp",
+          "width": 480,
+          "bytes": 12806
+        },
+        {
+          "path": "/images/storage-800.webp",
+          "width": 800,
+          "bytes": 26334
+        },
+        {
+          "path": "/images/storage.webp",
+          "width": 1000,
+          "bytes": 48924
+        }
+      ],
+      "sha256": "bc0b2f6021d5cb01a871d32eb7e458730ac686dcb66e4272d2b9eeaaf4f03d91"
+    },
+    "wallbox": {
+      "path": "/images/wallbox.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "Elektroauto an einer Wallbox vor einem Wohnhaus (Illustration)",
+      "caption": "KI-Illustration · keine Referenzanlage",
+      "scope": "DACH",
+      "type": "illustration",
+      "variants": [
+        {
+          "path": "/images/wallbox-480.webp",
+          "width": 480,
+          "bytes": 23068
+        },
+        {
+          "path": "/images/wallbox-800.webp",
+          "width": 800,
+          "bytes": 54082
+        },
+        {
+          "path": "/images/wallbox.webp",
+          "width": 1200,
+          "bytes": 124130
+        }
+      ],
+      "sha256": "402eba1a39cd92aeb270247d4cb0539fc61d390cec3680c740c223ca0676d9f9"
+    },
+    "ems": {
+      "path": "/images/ems.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "Energiekomponenten und Steuerung in einem Technikraum (Illustration)",
+      "caption": "KI-Illustration · keine Referenzanlage",
+      "scope": "DACH",
+      "type": "illustration",
+      "variants": [
+        {
+          "path": "/images/ems-480.webp",
+          "width": 480,
+          "bytes": 18884
+        },
+        {
+          "path": "/images/ems-800.webp",
+          "width": 800,
+          "bytes": 39396
+        },
+        {
+          "path": "/images/ems.webp",
+          "width": 1200,
+          "bytes": 77396
+        }
+      ],
+      "sha256": "2448b1c1c837cc4c8de4e6c91a5ed83707e7be8c90e470008bdee90b924268f8"
+    },
+    "renovation": {
+      "path": "/images/renovation.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "Modernisiertes älteres Wohnhaus mit erneuerten Fenstern (Illustration)",
+      "caption": "KI-Illustration · keine Referenzanlage",
+      "scope": "DACH",
+      "type": "illustration",
+      "variants": [
+        {
+          "path": "/images/renovation-480.webp",
+          "width": 480,
+          "bytes": 36480
+        },
+        {
+          "path": "/images/renovation-800.webp",
+          "width": 800,
+          "bytes": 96512
+        },
+        {
+          "path": "/images/renovation.webp",
+          "width": 1200,
+          "bytes": 231210
+        }
+      ],
+      "sha256": "bfaf5e7d9cb47df82f99044367381f60787bd8b35b7218278a2f4331115929b6"
+    },
+    "multifamily": {
+      "path": "/images/multifamily.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "Mehrfamilienhaus mit Solardach (Illustration)",
+      "caption": "KI-Illustration · keine Referenzanlage",
+      "scope": "DACH",
+      "type": "illustration",
+      "variants": [
+        {
+          "path": "/images/multifamily-480.webp",
+          "width": 480,
+          "bytes": 34800
+        },
+        {
+          "path": "/images/multifamily-800.webp",
+          "width": 800,
+          "bytes": 87752
+        },
+        {
+          "path": "/images/multifamily.webp",
+          "width": 1200,
+          "bytes": 194752
+        }
+      ],
+      "sha256": "a12cbd8c939bd1f5317f39334bb2d1c573118439b5307f863aca5ed7b59c851e"
+    },
+    "commercial": {
+      "path": "/images/commercial.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "Gewerbegebäude mit großflächiger Photovoltaik (Illustration)",
+      "caption": "KI-Illustration · keine Referenzanlage",
+      "scope": "DACH",
+      "type": "illustration",
+      "variants": [
+        {
+          "path": "/images/commercial-480.webp",
+          "width": 480,
+          "bytes": 34850
+        },
+        {
+          "path": "/images/commercial-800.webp",
+          "width": 800,
+          "bytes": 89534
+        },
+        {
+          "path": "/images/commercial.webp",
+          "width": 1200,
+          "bytes": 204332
+        }
+      ],
+      "sha256": "834dae285e691ce2609902f19b7b5e0484e9b7f92803ed4fc7a64aec2a0c9e84"
+    }
+  },
+  "routes": {
+    "/": "home",
+    "/loesungen/photovoltaik/": "pv",
+    "/loesungen/waermepumpen/": "heat",
+    "/loesungen/stromspeicher/": "storage",
+    "/loesungen/wallbox/": "wallbox",
+    "/loesungen/energiemanagement/": "ems",
+    "/loesungen/gebaeudeeffizienz/": "renovation",
+    "/immobilien/einfamilienhaus/": "home",
+    "/immobilien/altbau/": "renovation",
+    "/immobilien/mehrfamilienhaus/": "multifamily",
+    "/immobilien/gewerbe/": "commercial",
+    "/produkte/solarmodule/": "pv",
+    "/produkte/speicher/": "storage",
+    "/produkte/waermepumpen/": "heat",
+    "/produkte/wallbox/": "wallbox",
+    "/produkte/energiemanagement/": "ems",
+    "/wissen/photovoltaik-planung/": "pv",
+    "/wissen/waermepumpe-altbau/": "heat",
+    "/wissen/speicher-wirtschaftlichkeit/": "storage",
+    "/wissen/dynamische-stromtarife/": "ems",
+    "/probleme/hohe-stromkosten/": "ems",
+    "/probleme/hohe-heizkosten/": "renovation",
+    "/probleme/heizung-modernisieren/": "heat",
+    "/probleme/energieunabhaengigkeit/": "home"
+  },
+  "solution_ids": {
+    "verbrauchsanalyse": "ems",
+    "dach-pv": "pv",
+    "gewerbe-pv": "commercial",
+    "pv-eignungscheck": "pv",
+    "pv-nachruestung": "pv",
+    "pv-diagnose": "pv",
+    "pv-service": "pv",
+    "heimspeicher": "storage",
+    "speicher-nachruestung": "storage",
+    "speicher-diagnose": "storage",
+    "luft-wasser-waermepumpe": "heat",
+    "waermepumpen-check": "heat",
+    "wallbox": "wallbox",
+    "wallbox-pv": "wallbox",
+    "lastmanagement": "ems",
+    "smart-meter": "ems",
+    "energiemanagement": "ems",
+    "systemintegration": "home",
+    "energieberatung": "renovation",
+    "gebaeudedaemmung": "renovation",
+    "fenster-modernisierung": "renovation",
+    "mehrparteien-energieplanung": "multifamily",
+    "portfolio-check": "multifamily"
+  },
+  "legacy_paths": {
+    "/images/hero.webp": "home",
+    "/images/solar.webp": "pv",
+    "/images/heat.webp": "heat",
+    "/images/storage.webp": "storage",
+    "/images/wallbox.webp": "wallbox",
+    "/images/ems.webp": "ems",
+    "/images/renovation.webp": "renovation",
+    "/images/multifamily.webp": "multifamily",
+    "/images/commercial.webp": "commercial"
+  },
+  "solution_review": {
+    "verbrauchsanalyse": {
+      "asset": "ems",
+      "status": "generic_illustration"
+    },
+    "stromkostenrechner": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "tarifvergleich": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "dynamischer-tarif": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "dach-pv": {
+      "asset": "pv",
+      "status": "generic_illustration"
+    },
+    "balkon-pv": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "gewerbe-pv": {
+      "asset": "commercial",
+      "status": "generic_illustration"
+    },
+    "pv-eignungscheck": {
+      "asset": "pv",
+      "status": "generic_illustration"
+    },
+    "pv-nachruestung": {
+      "asset": "pv",
+      "status": "generic_illustration"
+    },
+    "pv-diagnose": {
+      "asset": "pv",
+      "status": "generic_illustration"
+    },
+    "pv-service": {
+      "asset": "pv",
+      "status": "generic_illustration"
+    },
+    "wechselrichter-check": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "heimspeicher": {
+      "asset": "storage",
+      "status": "generic_illustration"
+    },
+    "speicher-nachruestung": {
+      "asset": "storage",
+      "status": "generic_illustration"
+    },
+    "gewerbe-speicher": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "ersatzstrom": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "speicher-diagnose": {
+      "asset": "storage",
+      "status": "generic_illustration"
+    },
+    "luft-wasser-waermepumpe": {
+      "asset": "heat",
+      "status": "generic_illustration"
+    },
+    "sole-wasser-waermepumpe": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "warmwasser-waermepumpe": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "waermepumpen-check": {
+      "asset": "heat",
+      "status": "generic_illustration"
+    },
+    "heizungsoptimierung": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "heizungsdiagnose": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "heizungsservice": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "heizlastberechnung": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "heizflaechen-anpassung": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "hybridheizung": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "solarthermie": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "waermenetz": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "waermeplan-check": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "wallbox": {
+      "asset": "wallbox",
+      "status": "generic_illustration"
+    },
+    "wallbox-pv": {
+      "asset": "wallbox",
+      "status": "generic_illustration"
+    },
+    "mehrparteien-ladeplanung": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "lastmanagement": {
+      "asset": "ems",
+      "status": "generic_illustration"
+    },
+    "smart-meter": {
+      "asset": "ems",
+      "status": "generic_illustration"
+    },
+    "energiemanagement": {
+      "asset": "ems",
+      "status": "generic_illustration"
+    },
+    "systemintegration": {
+      "asset": "home",
+      "status": "generic_illustration"
+    },
+    "energieberatung": {
+      "asset": "renovation",
+      "status": "generic_illustration"
+    },
+    "gebaeudedaemmung": {
+      "asset": "renovation",
+      "status": "generic_illustration"
+    },
+    "fenster-modernisierung": {
+      "asset": "renovation",
+      "status": "generic_illustration"
+    },
+    "mehrparteien-energieplanung": {
+      "asset": "multifamily",
+      "status": "generic_illustration"
+    },
+    "netzanschluss-check": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "standort-check": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "gewerbe-waermecheck": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "heizkostenvergleich": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "wirtschaftlichkeitscheck": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "lebenszyklusvergleich": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "finanzierungsvergleich": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "foerder-check": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "angebotscheck": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "fachbetriebs-check": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "produktvergleich": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "garantie-check": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "projekt-check": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "anlage-bestandscheck": {
+      "asset": null,
+      "status": "text_first_no_verified_matching_asset"
+    },
+    "portfolio-check": {
+      "asset": "multifamily",
+      "status": "generic_illustration"
+    }
+  }
+}

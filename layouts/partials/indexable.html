@@ -1,0 +1,1 @@
+{{- return (and .Site.Params.releaseReady (eq hugo.Environment "production") (not .Params.noindex) (ne .Kind "404") (in .Site.Data.index_approval.approved_urls .RelPermalink)) -}}

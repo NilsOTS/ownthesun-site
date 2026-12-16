@@ -1,0 +1,12 @@
+{{- $r := site.Data.release -}}
+{{- $mode := "preview" -}}
+{{- if and (eq hugo.Environment "formtest") $r.form_test_authorized $r.free_plan_verified $r.processor_and_retention_reviewed -}}
+  {{- $mode = "test" -}}
+{{- else if and (eq hugo.Environment "production") site.Params.releaseReady $r.production_authorized $r.operator_and_legal_approved $r.lead_capture_e2e_passed $r.mailbox_e2e_passed $r.free_plan_verified $r.processor_and_retention_reviewed -}}
+  {{- if eq $r.contact_mode "netlify" -}}
+    {{- if $r.netlify_form_e2e_passed -}}{{- $mode = "netlify" -}}{{- end -}}
+  {{- else if eq $r.contact_mode "mail" -}}
+    {{- $mode = "mail" -}}
+  {{- end -}}
+{{- end -}}
+{{- return $mode -}}

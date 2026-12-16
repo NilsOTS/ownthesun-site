@@ -1,17 +1,12 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-  {{ partial "head.html" . }}
-  {{ partial "schema.html" . }}
-</head>
-<body class="{{ if .IsHome }}homepage{{ end }}">
-  {{/* partial "analytics_body.html" . */}} <!-- GTM/gtag noscript-Fallback direkt nach <body> -->
-  <div class="container">
-    {{ partial "header.html" . }}
-    <main>
-      {{ block "main" . }}{{ end }}
-    </main>
-    {{ partial "footer.html" . }}
-  </div>
+<!doctype html>
+<html lang="{{ with .Params.country_scope }}de-{{ . }}{{ else }}de{{ end }}">
+<head>{{ partial "head.html" . }}</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+{{ partial "header.html" . }}
+<main id="main">{{ block "main" . }}{{ end }}</main>
+{{ partial "footer.html" . }}
+<script src="/js/site.js" defer></script>
+{{ if and (ne hugo.Environment "production") (eq .Params.tool "project") }}<script src="/js/lead-preview.js" defer></script>{{ end }}
 </body>
 </html>

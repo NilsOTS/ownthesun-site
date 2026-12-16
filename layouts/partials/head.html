@@ -1,55 +1,26 @@
-<!-- Consentmanager (Autoblocking) – GANZ OBEN! -->
-<script type="text/javascript" data-cmp-ab="1"
-  src="https://cdn.consentmanager.net/delivery/autoblocking/0cb89007620a0.js"
-  data-cmp-host="d.delivery.consentmanager.net"
-  data-cmp-cdn="cdn.consentmanager.net"
-  data-cmp-codesrc="0"></script>
-
-<title>{{ if .Title }}{{ .Title }} | Own The Sun{{ else }}Own The Sun – 30 Jahre freie Energie aus der Sonne für Sie{{ end }}</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
-{{ if .Params.description }}
-  <meta name="description" content="{{ .Params.description }}">
-{{ else }}
-  <meta name="description" content="Premium-PV-Anlagen, Speicher, Wärmepumpen, Wallboxen & Energiemanagement – für nachhaltige Energie und 30 Jahre Unabhängigkeit.">
-{{ end }}
-
-<!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:locale" content="de_DE">
-<meta property="og:title" content="{{ if .Title }}{{ .Title }} | Own The Sun{{ else }}Own The Sun{{ end }}">
-<meta property="og:site_name" content="Own The Sun">
-{{ if .Params.description }}
-  <meta property="og:description" content="{{ .Params.description }}">
-{{ else }}
-  <meta property="og:description" content="Premium-PV-Anlagen, Speicher, Wärmepumpen, Wallboxen & Energiemanagement – für nachhaltige Energie und 30 Jahre Unabhängigkeit.">
-{{ end }}
+<title>{{ if .IsHome }}OWN THE SUN | Energie-Wissen für Ihr Zuhause{{ else }}{{ .Title }} | OWN THE SUN{{ end }}</title>
+<meta name="description" content="{{ .Description | default .Site.Params.description }}">
+{{ if not (partial "indexable.html" .) }}<meta name="robots" content="noindex, follow">{{ end }}
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="/images/OwnTheSun%20LOGO%20FINAL%202000.png">
+<meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
+<meta property="og:locale" content="{{ with .Params.country_scope }}de_{{ . }}{{ else }}de_DE{{ end }}">
+<meta property="og:title" content="{{ .Title }} | OWN THE SUN">
+<meta property="og:description" content="{{ .Description | default .Site.Params.description }}">
+<meta property="og:image" content="{{ (.Params.image | default "/images/hero.webp") | absURL }}">
 <meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:image" content="{{ "/images/ownthesun-og.png" | absURL }}">
+<link rel="stylesheet" href="/css/site.css">
+{{- $kind := "WebPage" -}}
+{{- if .IsHome }}{{ $kind = "WebSite" }}{{ end -}}
+{{- $schema := dict "@context" "https://schema.org" "@type" $kind "name" .Title "description" (.Description | default .Site.Params.description) "url" .Permalink "inLanguage" (cond (isset .Params "country_scope") (printf "de-%s" (.Params.country_scope | default "DE")) "de") -}}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
 
-<!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ if .Title }}{{ .Title }} | Own The Sun{{ else }}Own The Sun{{ end }}">
-{{ if .Params.description }}
-  <meta name="twitter:description" content="{{ .Params.description }}">
-{{ else }}
-  <meta name="twitter:description" content="Premium-PV-Anlagen, Speicher, Wärmepumpen, Wallboxen & Energiemanagement – für nachhaltige Energie und 30 Jahre Unabhängigkeit.">
-{{ end }}
-<meta name="twitter:image" content="{{ "/images/ownthesun-og.png" | absURL }}">
-<meta name="twitter:site" content="@OWNTHESUN_HANDLE">
-
-<!-- Favicon -->
-<link rel="icon" href="/favicon.ico">
-
-<!-- OWN THE SUN – CI FONTS -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
-
-<!-- CSS (erst Basis, dann CI, damit CI übersteuert) -->
-<link rel="stylesheet" href="/css/styles.css">
-<link rel="stylesheet" href="/css/ci.css">
-
-<!-- Analytics (gtag/Pixel via Partial) -->
-{{ partial "analytics.html" . }}
+{{- if and (not .IsHome) (ne .Kind "404") -}}
+{{- $crumbs := slice -}}{{- $pos := 1 -}}
+{{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" "Start" "item" .Site.Home.Permalink) -}}
+{{- range .Ancestors.Reverse -}}{{- if not .IsHome -}}{{- $pos = add $pos 1 -}}{{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .LinkTitle "item" .Permalink) -}}{{- end -}}{{- end -}}
+{{- $pos = add $pos 1 -}}{{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .LinkTitle "item" .Permalink) -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs | jsonify | safeJS }}</script>
+{{- end -}}

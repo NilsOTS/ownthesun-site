@@ -1,0 +1,61 @@
+[
+  {
+    "id": "kosten",
+    "label": "Kosten, Verbrauch & Wirtschaftlichkeit",
+    "routes": [
+      "/probleme/hohe-stromkosten/",
+      "/probleme/hohe-heizkosten/",
+      "/probleme/grundpreis-arbeitspreis/",
+      "/probleme/amortisation-unklar/"
+    ]
+  },
+  {
+    "id": "waerme",
+    "label": "Wärme & Heizung",
+    "routes": [
+      "/probleme/heizung-modernisieren/",
+      "/probleme/waermebedarf-unbekannt/",
+      "/probleme/hohe-vorlauftemperatur/"
+    ]
+  },
+  {
+    "id": "strom",
+    "label": "Solarstrom & Stromerzeugung",
+    "routes": [
+      "/probleme/verschattung/",
+      "/probleme/pv-und-dachsanierung/"
+    ]
+  },
+  {
+    "id": "speicher",
+    "label": "Speicher & Versorgungssicherheit",
+    "routes": [
+      "/probleme/energieunabhaengigkeit/",
+      "/probleme/speicher-nachruesten/",
+      "/probleme/speicher-kapazitaet/"
+    ]
+  },
+  {
+    "id": "mobilitaet",
+    "label": "Elektromobilität",
+    "routes": [
+      "/probleme/pv-ueberschussladen/",
+      "/probleme/lade-kosten-vergleichen/"
+    ]
+  },
+  {
+    "id": "investition",
+    "label": "Investition & Finanzierung",
+    "routes": [
+      "/probleme/kauf-oder-miete/"
+    ]
+  },
+  {
+    "id": "kauf",
+    "label": "Kauf, Anbieter & Qualität",
+    "routes": [
+      "/probleme/angebote-vergleichen/",
+      "/probleme/projekt-reihenfolge/"
+    ]
+  }
+]

@@ -1,13 +1,14 @@
-baseURL = "https://www.ownthesun.de/"
-languageCode = "de-de"
-title = "Own The Sun"
+baseURL = "https://ownthesun.de/"
+languageCode = "de"
+defaultContentLanguage = "de"
+title = "OWN THE SUN"
 enableRobotsTXT = true
-
+disableKinds = ["taxonomy", "term", "RSS"]
 [params]
-  tagline = "Erlebe die Kraft der Sonne in deinem Zuhause. Nachhaltige Energie für eine strahlende Zukunft."
-  Headline = "30 Jahre freie Energie aus der Sonne für Dich"
-  Subheadline = "Wir bieten hochklassige Produkte und lange Garantien"
-[markup]
-  [markup.goldmark]
-    [markup.goldmark.renderer]
-      unsafe = true
+  description = "Energie verständlich entscheiden: Wissen, Lösungen, Rechner und regionale Orientierung für Deutschland, Österreich und die Schweiz – regionaler Ausbau startet in Hamburg."
+  releaseReady = false
+  email = "info@ownthesun.de"
+[markup.goldmark.renderer]
+  unsafe = false
+[outputs]
+  home = ["HTML", "JSON"]

@@ -1,0 +1,49 @@
+{{- $mode := partial "contact-mode.html" . -}}
+<section class="contact-panel" id="contact-panel">
+{{ if eq $mode "preview" }}
+<h2>Unverbindliche Anfrage</h2>
+<p>In der lokalen Vorschau wird keine Anfrage übermittelt. Die nachfolgenden Felder zeigen den künftigen Ablauf.</p>
+<div class="tool-form contact-fields" aria-label="Anfragevorschau">
+<label for="preview-service">Projektart</label><select id="preview-service" disabled><option>Heizung / Wärmepumpe</option><option>Photovoltaik</option><option>Speicher / Nachrüstung</option><option>Wallbox</option><option>Andere Energiefrage</option></select>
+<label for="preview-country">Land</label><select id="preview-country" disabled><option>Deutschland</option><option>Österreich</option><option>Schweiz</option></select>
+<label for="preview-region">Ort oder PLZ</label><input id="preview-region" type="text" disabled placeholder="Ort oder PLZ">
+<label for="preview-role">Ihre Rolle</label><select id="preview-role" disabled><option>Bitte wählen</option></select>
+<label for="preview-timing">Zeitrahmen</label><select id="preview-timing" disabled><option>Bitte wählen</option></select>
+<label for="preview-email">E-Mail-Adresse</label><input id="preview-email" type="email" disabled placeholder="Keine Eingabe in der Vorschau">
+<button type="button" class="button button-outline" disabled>Anfrage senden (Vorschau)</button>
+</div>
+<p class="fine">Es werden keine personenbezogenen Daten erfasst. Nutzen Sie den <a href="/projekt-check/">Projekt-Check</a> für Ihre Planung.</p>
+{{ else if eq $mode "mail" }}
+<h2>Ihr Vorhaben per E-Mail besprechen</h2>
+<p>Schreiben Sie uns, worum es geht. Für eine erste Einordnung genügen Projektart, Land, Ort oder PLZ und Ihr Zeitrahmen. Eine genaue Anschrift brauchen wir zunächst nicht.</p>
+<a class="button button-gold" href="mailto:{{ .Site.Params.email }}?subject=Energieprojekt%20OWN%20THE%20SUN&amp;body=Projektart%3A%0ALand%3A%0AOrt%20oder%20PLZ%3A%0AZeitrahmen%3A%0AFrage%3A%0A">E-Mail-Anfrage öffnen →</a>
+<p class="fine">Der Link öffnet Ihr Mailprogramm. Senden Sie die E-Mail dort selbst ab. Kein automatischer Versand und keine automatische Weitergabe an Dritte. <a href="/datenschutz/">Datenschutzhinweise</a>.</p>
+{{ else }}
+{{ $name := "ots-energy-request-v1" }}{{ if eq $mode "test" }}{{ $name = "ots-energy-test-v1" }}{{ end }}
+{{ if eq $mode "test" }}<p class="test-notice"><strong>TESTBETRIEB – keine Kundenanfragen.</strong> Ausschließlich mit eigenen Testdaten nutzen. Keine Daten Dritter eingeben.</p>{{ else }}<p>Schildern Sie Ihr Vorhaben. Wir prüfen Ihre Anfrage persönlich und melden uns über den angegebenen Kontakt. Keine automatische Weitergabe und keine Zusage eines Fachbetriebs.</p>{{ end }}
+<form name="{{ $name }}" method="POST" action="/anfrage/danke/" data-netlify="true" netlify-honeypot="bot-field" class="tool-form contact-fields" id="energy-contact-form">
+<input type="hidden" name="form-name" value="{{ $name }}">
+<p hidden><label>Nicht ausfüllen <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<label for="contact-service">Projektart *</label>
+<select id="contact-service" name="service" required><option value="">Bitte wählen</option><option>Heizung erneuern / Wärmepumpe</option><option>Photovoltaik</option><option>Stromspeicher / Nachrüstung</option><option>Wallbox / Ladeinfrastruktur</option><option>Energiemanagement</option><option>Wartung oder Reparatur</option><option>Andere Energiefrage</option></select>
+<label for="contact-country">Land *</label><select id="contact-country" name="country" required><option>Deutschland</option><option>Österreich</option><option>Schweiz</option><option>Anderes Land</option></select>
+<label for="contact-location">Ort oder PLZ *</label>
+<input id="contact-location" name="location" type="text" required maxlength="80" autocomplete="address-level2" placeholder="z. B. Wedel oder 22880">
+<label for="contact-role">Ihre Rolle *</label>
+<select id="contact-role" name="role" required><option value="">Bitte wählen</option><option>Eigentümer/in</option><option>Beauftragte/r Entscheidungsträger/in</option><option>Mieter/in</option><option>Andere / noch ungeklärt</option></select>
+<label for="contact-timing">Zeitrahmen *</label>
+<select id="contact-timing" name="timing" required><option value="">Bitte wählen</option><option>Möglichst bald</option><option>Innerhalb 3 Monaten</option><option>Innerhalb 12 Monaten</option><option>Zunächst Orientierung</option></select>
+<label for="contact-email">E-Mail-Adresse *</label><input id="contact-email" name="email" type="email" required maxlength="254" autocomplete="email">
+<details class="contact-optional"><summary>Weitere Angaben (optional)</summary><div class="optional-fields"><label for="contact-property">Immobilie</label>
+<select id="contact-property" name="property"><option value="">Nicht angegeben</option><option>Einfamilienhaus</option><option>Mehrfamilienhaus</option><option>Reihenhaus</option><option>Wohnung / Mietobjekt</option><option>Gewerbe</option><option>Andere</option></select>
+<label for="contact-name">Name (optional)</label><input id="contact-name" name="name" type="text" maxlength="100" autocomplete="name">
+<label for="contact-phone">Telefon für gewünschten Rückruf (optional)</label><input id="contact-phone" name="phone" type="tel" maxlength="40" autocomplete="tel">
+<label for="contact-note">Kurze Projektbeschreibung (optional)</label><textarea id="contact-note" name="note" rows="4" maxlength="1000" placeholder="Bitte noch keine vollständige Anschrift, Finanz-, Gesundheits- oder anderen sensiblen Daten angeben."></textarea>
+</div></details>
+<label class="contact-ack"><input type="checkbox" name="privacy_notice_read" value="yes" required><span>Ich habe die <a href="/datenschutz/">Datenschutzhinweise</a> zur Kenntnis genommen und bitte um Rückmeldung zu meiner Anfrage.</span></label>
+<button type="submit" class="button button-gold">Unverbindliche Anfrage senden →</button>
+<p class="fine">* Pflichtfelder. Keine Bestellung, keine automatische Weitergabe, keine Newsletter-Anmeldung. Die Angaben dienen nur der Bearbeitung Ihres Anliegens.</p>
+</form>
+<p class="fine">Wenn das Absenden nicht funktioniert, können Sie uns per E-Mail kontaktieren: <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a>.</p>
+{{ end }}
+</section>

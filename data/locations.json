@@ -1,0 +1,217 @@
+[
+  {
+    "name": "Hamburg-Mitte",
+    "url": "/region/de/hamburg/hamburg-mitte/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "020000000000",
+      "level": "district_seed",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Hamburg-Altona",
+    "url": "/region/de/hamburg/altona/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "020000000000",
+      "level": "district_seed",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Hamburg-Eimsbüttel",
+    "url": "/region/de/hamburg/eimsbuettel/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "020000000000",
+      "level": "district_seed",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Hamburg-Niendorf",
+    "url": "/region/de/hamburg/niendorf/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "020000000000",
+      "level": "stadtteil_seed",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Hamburg-Schnelsen",
+    "url": "/region/de/hamburg/schnelsen/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "020000000000",
+      "level": "stadtteil_seed",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Hamburg-Eidelstedt",
+    "url": "/region/de/hamburg/eidelstedt/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "020000000000",
+      "level": "stadtteil_seed",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Hamburg-Blankenese",
+    "url": "/region/de/hamburg/blankenese/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "020000000000",
+      "level": "stadtteil_seed",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Wedel",
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/wedel/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "010560050050",
+      "level": "gemeinde",
+      "postcode_example": "22880",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Halstenbek",
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/halstenbek/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "010560018018",
+      "level": "gemeinde",
+      "postcode_example": "25469",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Schenefeld bei Hamburg",
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/schenefeld/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "010560044044",
+      "level": "gemeinde",
+      "postcode_example": "22869",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Quickborn",
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/quickborn/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "010560041041",
+      "level": "gemeinde",
+      "postcode_example": "25451",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Elmshorn",
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/elmshorn/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "010560015015",
+      "level": "gemeinde",
+      "postcode_example": "25335",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Norderstedt",
+    "url": "/region/de/schleswig-holstein/kreis-segeberg/norderstedt/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "010600063063",
+      "level": "gemeinde",
+      "postcode_example": "22846",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Rellingen",
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/rellingen/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "010560043043",
+      "level": "gemeinde",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Appen",
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/appen/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "010565690001",
+      "level": "gemeinde",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Uetersen",
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/uetersen/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "010560049049",
+      "level": "gemeinde",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Bönningstedt",
+    "url": "/region/de/schleswig-holstein/kreis-pinneberg/boenningstedt/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "010560005005",
+      "level": "gemeinde",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Hamburg-Rissen",
+    "url": "/region/de/hamburg/rissen/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "020000000000",
+      "level": "stadtteil_seed",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  },
+  {
+    "name": "Hamburg-Osdorf",
+    "url": "/region/de/hamburg/osdorf/",
+    "country_code": "DE",
+    "geo": {
+      "ars12": "020000000000",
+      "level": "stadtteil_seed",
+      "country_code": "DE"
+    },
+    "coverage": "named_seed_only"
+  }
+]

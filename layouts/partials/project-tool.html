@@ -1,0 +1,12 @@
+<form id="project-form" class="tool-form">
+<label for="project-country">Land</label><select id="project-country" name="country" required>{{ range .Site.Data.markets }}<option value="{{ .name }}">{{ .name }}</option>{{ end }}</select>
+<label for="project-location">Ort / PLZ (optional)</label><input id="project-location" name="location" placeholder="Ort oder Postleitzahl" maxlength="80">
+<label for="project-property">Immobilie</label><select id="project-property" name="property" required><option value="">Bitte wählen</option><option>Einfamilienhaus</option><option>Mehrfamilienhaus</option><option>Reihenhaus</option><option>Wohnung / Mietobjekt</option><option>Gewerbe</option></select>
+<label for="project-goal">Was möchten Sie erreichen?</label><select id="project-goal" name="goal" required><option value="">Bitte wählen</option><option>Stromkosten senken</option><option>Heizkosten senken</option><option>Heizung modernisieren</option><option>Mehr Eigenverbrauch</option><option>Elektroauto laden</option><option>Angebote vergleichen</option></select>
+<label for="project-heating">Aktuelle Heizung</label><select id="project-heating" name="heating"><option>Unbekannt / nicht relevant</option><option>Gas</option><option>Öl</option><option>Wärmepumpe</option><option>Fernwärme</option><option>Andere</option></select>
+<label for="project-timing">Zeithorizont</label><select id="project-timing" name="timing"><option>Orientierung</option><option>Innerhalb 3 Monaten</option><option>Innerhalb 12 Monaten</option><option>Später</option></select>
+<button type="submit" class="button button-gold">Meine Checkliste erstellen →</button>
+<p class="fine">Keine Kontaktdaten erforderlich. Ihre Eingaben bleiben im Browser und werden nicht an OWN THE SUN gesendet.</p>
+</form>
+<div id="project-result" class="tool-result" hidden aria-live="polite"><h2>Ihre Projekt-Checkliste</h2><pre id="project-summary"></pre><button id="download-project" class="button button-outline" type="button">Checkliste herunterladen</button><a class="button button-gold" href="/anfrage/">{{ if in (slice "netlify" "mail") (partial "contact-mode.html" .) }}Unverbindliche Anfrage{{ else }}Anfrage vorbereiten{{ end }} →</a></div>
+{{ partial "lead-preview.html" . }}

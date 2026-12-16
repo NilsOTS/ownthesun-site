@@ -1,0 +1,16 @@
+{{- $m := site.Data.visuals -}}
+{{- $id := "" -}}
+{{- if .Params.visual_id -}}
+  {{- $id = .Params.visual_id -}}
+{{- else if isset $m.routes .RelPermalink -}}
+  {{- $id = index $m.routes .RelPermalink -}}
+{{- else if and .Params.solution_id (not .Params.utility) -}}
+  {{- $id = index $m.solution_ids .Params.solution_id | default "" -}}
+{{- else if .Params.image -}}
+  {{- $id = index $m.legacy_paths .Params.image | default "" -}}
+{{- end -}}
+{{- $asset := dict -}}
+{{- if and $id (isset $m.assets $id) -}}
+  {{- $asset = index $m.assets $id -}}
+{{- end -}}
+{{- return $asset -}}

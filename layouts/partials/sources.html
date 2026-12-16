@@ -1,0 +1,4 @@
+{{ with .Params.source_context }}<p class="fine">{{ . }}</p>{{ end }}
+{{ with .Params.sources }}
+<section class="sources"><h2>Quellen &amp; weitere Informationen</h2><ul>{{ range . }}<li><a href="{{ .url }}" rel="noopener noreferrer">{{ .name }} ↗</a></li>{{ end }}</ul><p class="fine">Redaktioneller Stand: {{ $.Params.reviewed | default "16.12.2026" }}. Bedingungen und Angebote können sich ändern. Maßgeblich sind die aktuellen Angaben der zuständigen Stelle.</p></section>
+{{ end }}
