@@ -101,3 +101,4 @@ h1,h2,h3,.intro,.card,.intent,.prose,.article-side,.property-links a{overflow-wr
 @media(min-width:491px){.prose .finder-form{grid-template-columns:repeat(2,minmax(0,1fr))}.prose .finder-form button{grid-column:1/-1}}
 @media(min-width:801px){.region-focus{flex-direction:row;align-items:center;justify-content:space-between}.region-focus>div{max-width:70%}.region-focus .button{flex-shrink:0}}
 @media(max-width:1050px){.header-inner{gap:8px}.header-cta{display:inline-flex;font-size:.81rem;padding:9px 10px;min-height:44px;margin-left:auto;white-space:nowrap}.header-cta span{display:none}.mobile-nav summary{padding:9px 10px;white-space:nowrap}}
+.card > .visual-note{font-size:.75rem;line-height:1.35;color:var(--muted);margin:4px 12px 0;text-align:right}
