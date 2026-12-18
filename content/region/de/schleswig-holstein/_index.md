@@ -1,6 +1,6 @@
 {
-  "title": "Schleswig-Holstein – Pilotgebiet",
-  "description": "Energiefragen im Hamburger Umland, zunächst in Teilen der Kreise Pinneberg und Segeberg.",
+  "title": "Schleswig-Holstein",
+  "description": "Wärmeplanung und Energieprojekte für Ihr Zuhause im Hamburger Umland.",
   "weight": 2,
   "reviewed": "16.12.2026",
   "noindex": false,
@@ -16,4 +16,4 @@
   "country_scope": "DE"
 }
 
-Die kommunalen Planungsstände sind unterschiedlich. Die einzelnen Ortsseiten verweisen auf veröffentlichte Informationen. Die genaue Außengrenze des Piloten wird noch anhand der ursprünglichen Karte festgelegt.
+Welche Heizungs- und Energielösungen kommen für Ihr Zuhause infrage? Informieren Sie sich über die Wärmeplanung in Ihrer Kommune und klären Sie die Voraussetzungen für Ihre Immobilie. Die regionalen Informationen sind nach Kreisen und Orten gegliedert. Wählen Sie Ihren Ort aus oder nutzen Sie den [kostenlosen Projekt-Check](/projekt-check/), wenn Sie weitere Orientierung brauchen.

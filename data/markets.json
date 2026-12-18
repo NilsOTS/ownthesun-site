@@ -6,7 +6,7 @@
     "currency": "EUR",
     "geo_namespace": "IV_GEO_MASTER_V6_STRICT",
     "status": "pilot",
-    "label": "Pilotregion Hamburg & Umland",
+    "label": "Hamburg und Umland",
     "url": "/region/de/"
   },
   {
@@ -16,7 +16,7 @@
     "currency": "EUR",
     "geo_namespace": "AT_native_pending",
     "status": "planned",
-    "label": "Regionalbereich in Vorbereitung",
+    "label": "Allgemeine Orientierung",
     "url": "/region/at/"
   },
   {
@@ -26,7 +26,7 @@
     "currency": "CHF",
     "geo_namespace": "CH_native_pending",
     "status": "planned",
-    "label": "Regionalbereich in Vorbereitung",
+    "label": "Allgemeine Orientierung",
     "url": "/region/ch/"
   }
 ]

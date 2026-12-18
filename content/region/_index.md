@@ -9,6 +9,6 @@
   "eyebrow": "REGIONALE ENERGIEINFORMATIONEN"
 }
 
-Der regionale Schwerpunkt liegt derzeit in Hamburg und im angrenzenden Schleswig-Holstein. Allgemeine Entscheidungshilfen stehen unabhängig vom Wohnort bereit. Weitere Länderbereiche werden erst nach fachlicher Prüfung ausgebaut.
+Energiefragen zu Ihrem Wohnort? Finden Sie Informationen für Hamburg und das angrenzende Schleswig-Holstein. Auch wenn Ihr Ort noch nicht aufgeführt ist, können Sie die allgemeinen Ratgeber und den kostenlosen Projekt-Check nutzen. Örtliche Bedingungen und Angebote müssen Sie für Ihre Immobilie gesondert klären.
 
 [Ort oder Thema suchen](/suche/).

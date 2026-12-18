@@ -24,9 +24,11 @@
   "related": [
     "/loesungen/waermepumpen",
     "/loesungen/waermenetz",
-    "/region/"
+    "/region/",
+    "/projekt-check/"
   ]
 }
+
 
 | Kriterium | Wärmepumpe | Wärmenetz |
 |---|---|---|
@@ -36,3 +38,18 @@
 | Prüfung | Heizlast, Aufstellort, Heizflächen | Preisblatt, Anschlussangebot, Vertrag |
 
 Ein kommunaler Wärmeplan gibt eine erste Orientierung. Ein tatsächliches Angebot ist damit nicht automatisch verbunden. Lassen Sie sich vollständige Kosten und Leistungsumfänge für denselben Wärmebedarf darstellen.
+
+## So machen Sie zwei Angebote vergleichbar
+
+Notieren Sie für beide Varianten dieselbe Immobilie, denselben betrachteten Wärmebedarf und denselben Zeitraum. Das folgende Arbeitsblatt gehört zu Ihren Unterlagen; unbekannte Werte bleiben offen.
+
+| Unterlage | Eigene Wärmepumpe | Wärmenetz |
+|---|---|---|
+| Investition | Aufstellung, Einbindung, erforderliche Nebenarbeiten | Anschluss, Übergabetechnik, Umbau im Gebäude |
+| Jährliche Kosten | erwarteter Strombedarf mit dokumentierter Annahme, Betriebs- und Wartungskosten | Wärmemenge, Arbeitspreis, Grundpreis und weitere Vertragskosten |
+| Ungewissheit | Betriebsbedingungen, notwendige Anpassungen | verbindlicher Anschlusszeitpunkt, Preisänderungsbedingungen |
+| Zuständigkeit | Planung, Montage, Inbetriebnahme, Service | Anschluss, Übergabestation, Wärmeversorgung und Service |
+
+Verlangen Sie jeweils die vollständigen Leistungsgrenzen und die zugrunde gelegten Annahmen. Sind Anschluss oder technische Eignung noch unklar, ist die Variante zunächst nicht vollständig vergleichbar. Eine individuelle Wirtschaftlichkeitsrechnung ersetzt dieses Arbeitsblatt nicht.
+
+[Allgemeine Projekt-Checkliste erstellen](/projekt-check/) – oder zunächst die [Wärmeplanung für Ihre Region](/region/) recherchieren.

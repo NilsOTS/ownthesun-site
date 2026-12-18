@@ -1,6 +1,6 @@
 {
   "title": "Kreis Pinneberg",
-  "description": "Ortsbezogene Energieorientierung für den Teil des Kreises im Pilotgebiet.",
+  "description": "Wärmeplanung, Heizungsmodernisierung und Energiefragen im Kreis Pinneberg.",
   "weight": 1,
   "reviewed": "16.12.2026",
   "noindex": false,
@@ -16,4 +16,4 @@
   "country_scope": "DE"
 }
 
-Die veröffentlichten Wärmeplanungen der jeweiligen Kommune bilden einen wichtigen Ausgangspunkt. Die folgenden Orte sind explizit Teil der gewählten Pilotkonzeption; weitere Orte werden nach der Grenzprüfung ergänzt.
+Die Wärmeplanung Ihrer Kommune gibt Ihnen Orientierung für eine Heizungsentscheidung. Wählen Sie Ihren Ort, um zu erfahren, welche Unterlagen und örtlichen Informationen bei der Planung helfen. Ob ein Anschluss oder eine eigene Heizungsanlage infrage kommt, hängt von Ihrer Immobilie und konkreten Angeboten ab.

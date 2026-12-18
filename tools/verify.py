@@ -2,8 +2,12 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
-import sys, json, hashlib, tomllib, xml.etree.ElementTree as ET
-root=Path(sys.argv[1] if len(sys.argv)>1 else "public").resolve()
+import argparse, sys, json, hashlib, tomllib, xml.etree.ElementTree as ET
+parser_cli=argparse.ArgumentParser(description=__doc__)
+parser_cli.add_argument("public", nargs="?", default="public")
+parser_cli.add_argument("--mode", choices=("preview","production"), help="Explicit verification mode. Default preserves historical release inference.")
+args=parser_cli.parse_args()
+root=Path(args.public).resolve()
 repo=Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
  def __init__(self): super().__init__();self.urls=[];self.h1=0;self.robots=[];self.canonical=[];self.ids=[]
@@ -16,7 +20,9 @@ class Page(HTMLParser):
   for k in ("href","src","action"):
    if a.get(k):self.urls.append(a[k])
 errors=[]; rendered_indexable=set(); pages=sorted(root.rglob("*.html"));links=0
-preview=not json.loads((repo/"data/release.json").read_text())["production_authorized"]
+production_authorized=json.loads((repo/"data/release.json").read_text())["production_authorized"]
+preview=(args.mode=="preview") if args.mode else not production_authorized
+if not preview and not production_authorized:errors.append("production verification requires authorization")
 for p in pages:
  parser=Page();parser.feed(p.read_text(encoding="utf-8"))
  if parser.h1!=1:errors.append(f"{p.relative_to(root)}: {parser.h1} H1")
@@ -68,6 +74,9 @@ if any(r.get("from")=="/*" and r.get("status",301)==200 for r in redirects):erro
 for old in ["/","/kontakt/","/faq/","/impressum/","/datenschutz/","/nutzungsbedingungen/"]:
  q=root/old.strip("/")/"index.html"
  if not q.is_file():errors.append("existing public URL removed: "+old)
-report={"html_pages":len(pages),"seed_pages":len(seed),"checked_local_links":links,"sitemap_urls":len(sitemap),"editorial_seed_candidates":sum(x["status"]=="content_seed" for x in seed),"search_index_records":len(idx),"legacy_faq_fragments":len(legacy_ids),"legacy_redirect_rules":len(legacy_routes),"errors":errors,"status":"PASS" if not errors else "FAIL"}
+from customer_language import review_public
+copy_findings=review_public(root,preview)
+errors.extend("customer-language: "+r["path"]+" | "+r["surface"]+" | "+r["term"] for r in copy_findings)
+report={"html_pages":len(pages),"seed_pages":len(seed),"checked_local_links":links,"sitemap_urls":len(sitemap),"editorial_seed_candidates":sum(x["status"]=="content_seed" for x in seed),"search_index_records":len(idx),"legacy_faq_fragments":len(legacy_ids),"legacy_redirect_rules":len(legacy_routes),"customer_language_findings":len(copy_findings),"errors":errors,"status":"PASS" if not errors else "FAIL"}
 print(json.dumps(report,indent=2,ensure_ascii=False))
 sys.exit(bool(errors))

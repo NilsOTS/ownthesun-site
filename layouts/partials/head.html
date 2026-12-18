@@ -1,3 +1,4 @@
+{{- $locale := partial "locale.html" . -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}OWN THE SUN | Energie-Wissen für Ihr Zuhause{{ else }}{{ .Title }} | OWN THE SUN{{ end }}</title>
@@ -6,7 +7,7 @@
 <link rel="canonical" href="{{ .Permalink }}">
 <link rel="icon" href="/images/OwnTheSun%20LOGO%20FINAL%202000.png">
 <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
-<meta property="og:locale" content="{{ with .Params.country_scope }}de_{{ . }}{{ else }}de_DE{{ end }}">
+{{ with $locale.ogLocale }}<meta property="og:locale" content="{{ . }}">{{ end }}
 <meta property="og:title" content="{{ .Title }} | OWN THE SUN">
 <meta property="og:description" content="{{ .Description | default .Site.Params.description }}">
 <meta property="og:image" content="{{ (.Params.image | default "/images/hero.webp") | absURL }}">
@@ -14,7 +15,7 @@
 <link rel="stylesheet" href="/css/site.css">
 {{- $kind := "WebPage" -}}
 {{- if .IsHome }}{{ $kind = "WebSite" }}{{ end -}}
-{{- $schema := dict "@context" "https://schema.org" "@type" $kind "name" .Title "description" (.Description | default .Site.Params.description) "url" .Permalink "inLanguage" (cond (isset .Params "country_scope") (printf "de-%s" (.Params.country_scope | default "DE")) "de") -}}
+{{- $schema := dict "@context" "https://schema.org" "@type" $kind "name" .Title "description" (.Description | default .Site.Params.description) "url" .Permalink "inLanguage" $locale.language -}}
 <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
 
 {{- if and (not .IsHome) (ne .Kind "404") -}}

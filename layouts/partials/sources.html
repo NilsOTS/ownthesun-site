@@ -1,4 +1,9 @@
 {{ with .Params.source_context }}<p class="fine">{{ . }}</p>{{ end }}
 {{ with .Params.sources }}
-<section class="sources"><h2>Quellen &amp; weitere Informationen</h2><ul>{{ range . }}<li><a href="{{ .url }}" rel="noopener noreferrer">{{ .name }} ↗</a></li>{{ end }}</ul><p class="fine">Redaktioneller Stand: {{ $.Params.reviewed | default "16.12.2026" }}. Bedingungen und Angebote können sich ändern. Maßgeblich sind die aktuellen Angaben der zuständigen Stelle.</p></section>
+<section class="sources">
+{{ if eq $.Params.sources_mode "compact" }}<details><summary>Quellen &amp; weitere Informationen</summary>{{ else }}<h2>Quellen &amp; weitere Informationen</h2>{{ end }}
+<ul>{{ range . }}<li><a href="{{ .url }}" rel="noopener noreferrer">{{ .name }} ↗</a></li>{{ end }}</ul>
+{{ if ne $.Params.source_date_mode "fact_only" }}{{ with $.Params.reviewed }}<p class="fine">Redaktioneller Stand: {{ . }}. Bedingungen und Angebote können sich ändern. Maßgeblich sind die aktuellen Angaben der zuständigen Stelle.</p>{{ end }}{{ end }}
+{{ if eq $.Params.sources_mode "compact" }}</details>{{ end }}
+</section>
 {{ end }}

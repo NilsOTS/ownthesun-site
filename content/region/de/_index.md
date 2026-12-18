@@ -10,6 +10,6 @@
   "country_scope": "DE"
 }
 
-Entdecken Sie regionale Informationen zur Energieplanung und die vorhandenen Standortseiten. Eine Standortseite ist noch kein Nachweis für die Verfügbarkeit eines Fachbetriebs.
+Wählen Sie Ihren Ort, um Informationen zur Wärmeplanung und zu Energieprojekten für Ihr Zuhause zu finden. Ob ein Fachbetrieb Ihr Vorhaben übernehmen kann, muss für Ihre Immobilie konkret geklärt werden.
 
 [Ort oder PLZ suchen](/suche/).

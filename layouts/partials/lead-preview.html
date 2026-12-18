@@ -10,8 +10,8 @@
 <select id="lead-category" required><option value="">Bitte wählen</option><option value="heating">Heizung erneuern / Wärmepumpe</option><option value="pv">Photovoltaik installieren</option><option value="storage">Stromspeicher / Nachrüstung</option><option value="wallbox">Wallbox / Ladeinfrastruktur</option><option value="service">Wartung oder Reparatur</option><option value="advice">Allgemeine Energieorientierung</option></select>
 <label for="lead-role">Welche Rolle haben Sie beim Projekt?</label>
 <select id="lead-role" required><option value="">Bitte wählen</option><option value="owner">Eigentümer/in</option><option value="authorized">Beauftragte/r Entscheidungsträger/in</option><option value="tenant">Mieter/in</option><option value="other">Andere / noch ungeklärt</option></select>
-<div id="lead-location-wrap"><label for="lead-location">Benannter Pilotstandort</label>
-<select id="lead-location" required><option value="">Bitte wählen</option>{{ range .Site.Data.locations }}<option value="{{ .url }}">{{ .name }}</option>{{ end }}<option value="other">Anderer Ort / noch nicht zugeordnet</option></select><p class="fine">Nur die {{ len .Site.Data.locations }} bereits vorbereiteten Orte werden hier angezeigt. Das gesamte Pilotgebiet wird noch erfasst.</p></div>
+<div id="lead-location-wrap"><label for="lead-location">Wo befindet sich Ihre Immobilie?</label>
+<select id="lead-location" required><option value="">Bitte wählen</option>{{ range .Site.Data.locations }}<option value="{{ .url }}">{{ .name }}</option>{{ end }}<option value="other">Anderer Ort</option></select><p class="fine">Ist Ihr Ort nicht aufgeführt, wählen Sie „Anderer Ort“. Die Verfügbarkeit eines Fachbetriebs muss für Ihr Vorhaben gesondert geprüft werden.</p></div>
 <button class="button button-gold" id="lead-evaluate" type="button">Projektprofil prüfen →</button>
 </form>
 <div id="lead-preview-result" class="tool-result" hidden role="status" aria-live="polite"></div>

@@ -8,8 +8,8 @@
   function classify(p, knownLocations){
     const reasons=[];
     if(!validCategories.has(p.category)) reasons.push("Leistung noch unklar.");
-    if(p.country!=="Deutschland") reasons.push("Regionale Vermittlung ist in diesem Land noch nicht freigegeben.");
-    else if(!knownLocations.has(p.location)) reasons.push("Standort noch nicht eindeutig dem vorbereiteten Pilotbestand zugeordnet.");
+    if(p.country!=="Deutschland") reasons.push("Für dieses Land können wir Ihnen derzeit keine konkrete Vermittlung zusagen.");
+    else if(!knownLocations.has(p.location)) reasons.push("Für Ihren Ort muss die Verfügbarkeit eines passenden Fachbetriebs gesondert geprüft werden.");
     if(!commercialHypotheses.has(p.category)) reasons.push("Allgemeine Orientierung ist noch keine konkrete Projektanfrage.");
     if(!decisionRoles.has(p.role)) reasons.push("Projektentscheidung bzw. Beauftragung noch zu klären.");
     if(!activeTiming.has(p.timing)) reasons.push("Konkreter Projektzeitrahmen noch zu klären.");
@@ -40,7 +40,7 @@
         r.reasons.forEach(reason=>{const li=document.createElement("li");li.textContent=reason;list.append(li)});
         output.append(list);
       }
-      const p=document.createElement("p");p.textContent="Für eine echte Anfrage müssten die regionale Abdeckung, der zuständige Fachbetrieb und der zulässige Kontaktweg erst bestätigt werden. Es wurde nichts übermittelt.";output.append(p);
+      const p=document.createElement("p");p.textContent="Bevor ein Fachbetrieb Sie kontaktieren kann, müssen die Zuständigkeit und der Kontaktweg geklärt werden. Es wurde nichts übermittelt.";output.append(p);
       output.hidden=false;
     }
     form.addEventListener("submit",e=>{e.preventDefault();evaluate()});

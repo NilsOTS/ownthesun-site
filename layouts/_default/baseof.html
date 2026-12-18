@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="{{ with .Params.country_scope }}de-{{ . }}{{ else }}de{{ end }}">
+{{- $locale := partial "locale.html" . -}}
+<html lang="{{ $locale.language }}">
 <head>{{ partial "head.html" . }}</head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>

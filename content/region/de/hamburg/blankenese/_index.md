@@ -1,6 +1,6 @@
 {
   "title": "Energie in Hamburg-Blankenese",
-  "description": "Energieprojekte im Elbkorridor fachlich vorbereiten.",
+  "description": "Photovoltaik und Heizungsplanung für Ihr Zuhause in Blankenese.",
   "weight": 10,
   "reviewed": "16.12.2026",
   "noindex": true,

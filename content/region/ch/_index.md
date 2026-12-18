@@ -1,13 +1,13 @@
 {
   "title": "Schweiz",
-  "description": "Der Schweizer Regionalbereich ist in Vorbereitung.",
+  "description": "Allgemeine Entscheidungshilfen für Energieprojekte in der Schweiz.",
   "weight": 3,
   "reviewed": "16.12.2026",
   "noindex": true,
   "utility": false,
   "keywords": [],
-  "eyebrow": "Regionalbereich in Vorbereitung",
+  "eyebrow": "Energieprojekte planen",
   "country_scope": "CH"
 }
 
-Allgemeine Entscheidungshilfen finden Sie schon im [Wissensbereich](/wissen/) und in den [Lösungswelten](/loesungen/). Regionale Förder-, Tarif-, Rechts- und Partnerinformationen werden für die Schweiz separat geprüft, bevor lokale Seiten freigegeben werden.
+Informieren Sie sich im [Wissensbereich](/wissen/) und zu [Energielösungen](/loesungen/). Für die Schweiz liegen hier noch keine geprüften regionalen Förder-, Tarif-, Rechts- oder Fachbetriebsinformationen vor. Prüfen Sie die Bedingungen an Ihrem Wohnort, bevor Sie eine Entscheidung treffen.

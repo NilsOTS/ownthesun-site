@@ -1,0 +1,11 @@
+{{- /* country_scope is geographic scope, not a locale. Unscoped pages retain the existing German Open Graph default. */ -}}
+{{- $scope := .Params.country_scope | default "" -}}
+{{- $language := "de" -}}
+{{- $ogLocale := "" -}}
+{{- if eq $scope "" -}}
+  {{- $ogLocale = "de_DE" -}}
+{{- else if in (slice "DE" "AT" "CH") $scope -}}
+  {{- $language = printf "de-%s" $scope -}}
+  {{- $ogLocale = printf "de_%s" $scope -}}
+{{- end -}}
+{{- return (dict "language" $language "ogLocale" $ogLocale) -}}

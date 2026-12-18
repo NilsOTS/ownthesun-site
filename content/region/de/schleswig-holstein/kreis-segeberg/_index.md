@@ -1,6 +1,6 @@
 {
   "title": "Kreis Segeberg",
-  "description": "Energieorientierung für den Pilotanteil im Kreis Segeberg.",
+  "description": "Energiefragen für Ihr Zuhause im Kreis Segeberg: Wärmeplanung und nächste Planungsschritte.",
   "weight": 2,
   "reviewed": "16.12.2026",
   "noindex": false,
@@ -16,4 +16,4 @@
   "country_scope": "DE"
 }
 
-Zum Start ist Norderstedt als benannter Standort aufgenommen. Weitere Orte werden nach Fixierung der Pilotgrenze ergänzt.
+Planen Sie ein Energieprojekt in Norderstedt? Informieren Sie sich über die örtliche Wärmeplanung und bereiten Sie Ihre Heizungsentscheidung vor. Wohnen Sie in einem anderen Ort des Kreises? Der [kostenlose Projekt-Check](/projekt-check/) hilft Ihnen, die nächsten Planungsschritte einzuordnen. Konkrete Versorgungs- und Fachbetriebsangebote müssen für Ihre Immobilie gesondert geklärt werden.
